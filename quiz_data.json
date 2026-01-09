@@ -1,0 +1,5171 @@
+[
+  {
+    "question": "Which is not a toxemic infection?",
+    "options": [
+      "relapsing fever",
+      "tetanus",
+      "gas gangrene",
+      "botulism",
+      "diphtheria"
+    ],
+    "correct": "relapsing fever"
+  },
+  {
+    "question": "Which is not a toxemic infection?",
+    "options": [
+      "psittacosis",
+      "tetanus",
+      "gas gangrene",
+      "botulism",
+      "diphtheria"
+    ],
+    "correct": "psittacosis"
+  },
+  {
+    "question": "Which is a toxemic infection?",
+    "options": [
+      "botulism",
+      "psittacosis",
+      "typhus",
+      "tuberculosis"
+    ],
+    "correct": "botulism"
+  },
+  {
+    "question": "Which is a toxemic infection?",
+    "options": [
+      "diphtheria",
+      "psittacosis",
+      "typhus",
+      "tuberculosis"
+    ],
+    "correct": "diphtheria"
+  },
+  {
+    "question": "Which is a toxemic infection?",
+    "options": [
+      "tetanus",
+      "relapsing fever",
+      "gonorrhea",
+      "syphilis"
+    ],
+    "correct": "tetanus"
+  },
+  {
+    "question": "Which genus does not have coiled bacteria?",
+    "options": [
+      "Francisella",
+      "Treponema",
+      "Borellia",
+      "Campylobacter",
+      "Leptospira"
+    ],
+    "correct": "Francisella"
+  },
+  {
+    "question": "Which genus does not have coiled bacteria?",
+    "options": [
+      "Streptococcus",
+      "Treponema",
+      "Borrelia",
+      "Campylobacter",
+      "Leptospira"
+    ],
+    "correct": "Streptococcus"
+  },
+  {
+    "question": "Which genus does not have coiled bacteria?",
+    "options": [
+      "Neisseria",
+      "Treponema",
+      "Borellia",
+      "Campylobacter",
+      "Leptospira"
+    ],
+    "correct": "Neisseria"
+  },
+  {
+    "question": "The bacteria of this genus are coiled:",
+    "options": [
+      "Treponema",
+      "Streptococcus",
+      "Staphylococcus",
+      "Shigella",
+      "Neisseria"
+    ],
+    "correct": "Treponema"
+  },
+  {
+    "question": "The bacteria of this genus are coiled:",
+    "options": [
+      "Leptospira",
+      "Streptococcus",
+      "Staphylococcus",
+      "Shigella",
+      "Neisseria"
+    ],
+    "correct": "Leptospira"
+  },
+  {
+    "question": "Gram-positive rods are the bacteria of the genus:",
+    "options": [
+      "Clostridium",
+      "Esherichia",
+      "Salmonella",
+      "Shigella",
+      "Francisella"
+    ],
+    "correct": "Clostridium"
+  },
+  {
+    "question": "Gram-positive rods are the bacteria of the genus:",
+    "options": [
+      "Corynebacterium",
+      "Esherichia",
+      "Salmonella",
+      "Shigella",
+      "Francisella"
+    ],
+    "correct": "Corynebacterium"
+  },
+  {
+    "question": "Gram-positive rods are the bacteria of the genus:",
+    "options": [
+      "Mycobacterium",
+      "Esherichia",
+      "Salmonella",
+      "Shigella",
+      "Francisella"
+    ],
+    "correct": "Mycobacterium"
+  },
+  {
+    "question": "Gram-positive rods are the bacteria of the genus:",
+    "options": [
+      "Bacillus",
+      "Treponema",
+      "Salmonella",
+      "Shigella",
+      "Neisseria"
+    ],
+    "correct": "Bacillus"
+  },
+  {
+    "question": "Gram-negative rods are the bacteria of the genus:",
+    "options": [
+      "Esherichia",
+      "Clostridium",
+      "Mycobacterium",
+      "Corynebacterium"
+    ],
+    "correct": "Esherichia"
+  },
+  {
+    "question": "Gram-negative rods are the bacteria of the genus:",
+    "options": [
+      "Salmonella",
+      "Clostridium",
+      "Corynebacterium",
+      "Bacillus"
+    ],
+    "correct": "Salmonella"
+  },
+  {
+    "question": "Gram-negative rods are the bacteria of the genus:",
+    "options": [
+      "Bordetella",
+      "Mycobacterium",
+      "Corynebacterium",
+      "Bacillus"
+    ],
+    "correct": "Bordetella"
+  },
+  {
+    "question": "Gram-negative rods are the bacteria of the genus:",
+    "options": [
+      "Francisella",
+      "Mycobacterium",
+      "Corynebacterium",
+      "Bacillus"
+    ],
+    "correct": "Francisella"
+  },
+  {
+    "question": "Vaccination is administered in case of:",
+    "options": [
+      "anthrax",
+      "relapsing fever",
+      "gonorrhea",
+      "psittacosis",
+      "syphilis"
+    ],
+    "correct": "anthrax"
+  },
+  {
+    "question": "Vaccination is administered in case of:",
+    "options": [
+      "pertussis",
+      "relapsing fever",
+      "gonorrhea",
+      "psittacosis",
+      "syphilis"
+    ],
+    "correct": "pertussis"
+  },
+  {
+    "question": "Vaccination is administered in case of:",
+    "options": [
+      "diphtheria",
+      "paratyphoid fever",
+      "gonorrhea",
+      "mycoplasmosis",
+      "candidiasis"
+    ],
+    "correct": "diphtheria"
+  },
+  {
+    "question": "Vaccination is administered in case of:",
+    "options": [
+      "tetanus",
+      "listeriosis",
+      "scarlet fever",
+      "syphilis"
+    ],
+    "correct": "tetanus"
+  },
+  {
+    "question": "Vaccination is administered in case of:",
+    "options": [
+      "cholera",
+      "gonorrhea",
+      "Lyme disease",
+      "Legionnaires’ disease"
+    ],
+    "correct": "cholera"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "relapsing fever",
+      "tularemia",
+      "typhus",
+      "anthrax",
+      "typhoid fever"
+    ],
+    "correct": "relapsing fever"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "syphilis",
+      "diphtheria",
+      "typhus",
+      "pertussis",
+      "typhoid fever"
+    ],
+    "correct": "syphilis"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "gonorrhea",
+      "brucellosis",
+      "plague",
+      "tuberculosis"
+    ],
+    "correct": "gonorrhea"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "scarlet fever",
+      "anthrax",
+      "typhus",
+      "tetanus"
+    ],
+    "correct": "scarlet fever"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "borreliosis",
+      "brucellosis",
+      "typhoid fever",
+      "diphteria"
+    ],
+    "correct": "borreliosis"
+  },
+  {
+    "question": "Vaccination is not administered in case of:",
+    "options": [
+      "colibacillosis (E.coli infection)",
+      "brucellosis",
+      "typhoid fever",
+      "diphtheria"
+    ],
+    "correct": "colibacillosis (E.coli infection)"
+  },
+  {
+    "question": "Gram-negative cocci are the bacteria of the genus:",
+    "options": [
+      "Veilonella",
+      "Treponema",
+      "Salmonella",
+      "Shigella",
+      "Corynebacterium"
+    ],
+    "correct": "Veilonella"
+  },
+  {
+    "question": "Gram-negative cocci are the bacteria of the genus:",
+    "options": [
+      "Neisseria",
+      "Treponema",
+      "Salmonella",
+      "Shigella",
+      "Corynebacterium"
+    ],
+    "correct": "Neisseria"
+  },
+  {
+    "question": "Gram-positive cocci are the bacteria of the genus:",
+    "options": [
+      "Streptococcus",
+      "Treponema",
+      "Shigella",
+      "Corynebacterium",
+      "Neisseria"
+    ],
+    "correct": "Streptococcus"
+  },
+  {
+    "question": "Gram-positive cocci are the bacteria of the genus:",
+    "options": [
+      "Staphylococcus",
+      "Salmonella",
+      "Shigella",
+      "Corynebacterium",
+      "Neisseria"
+    ],
+    "correct": "Staphylococcus"
+  },
+  {
+    "question": "Which genus of bacteria has H-antigen?",
+    "options": [
+      "Salmonella",
+      "Staphylococcus",
+      "Shigella",
+      "Corynebacterium",
+      "Neisseria"
+    ],
+    "correct": "Salmonella"
+  },
+  {
+    "question": "Which genus of bacteria has H-antigen?",
+    "options": [
+      "Esherichia",
+      "Staphylococcus",
+      "Shigella",
+      "Corynebacterium",
+      "Neisseria"
+    ],
+    "correct": "Esherichia"
+  },
+  {
+    "question": "Which genus of bacteria has H-antigen?",
+    "options": [
+      "Vibrio",
+      "Streptococcus",
+      "Shigella",
+      "Mycobacterium"
+    ],
+    "correct": "Vibrio"
+  },
+  {
+    "question": "Which genus of bacteria does not have H-antigen?",
+    "options": [
+      "Shigella",
+      "Vibrio",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Shigella"
+  },
+  {
+    "question": "Which genus of bacteria does not have H-antigen?",
+    "options": [
+      "Streptococcus",
+      "Vibrio",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Streptococcus"
+  },
+  {
+    "question": "Which genus of bacteria has K-antigen?",
+    "options": [
+      "Esherichia",
+      "Corynebacterium",
+      "Treponema",
+      "Leptospira"
+    ],
+    "correct": "Esherichia"
+  },
+  {
+    "question": "Which genus of bacteria has K-antigen?",
+    "options": [
+      "Salmonella",
+      "Corynebacterium",
+      "Treponema",
+      "Leptospira"
+    ],
+    "correct": "Salmonella"
+  },
+  {
+    "question": "The bacteria of this genus are aerobes:",
+    "options": [
+      "Neisseria",
+      "Shigella",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Neisseria"
+  },
+  {
+    "question": "The bacteria of this genus are aerobes:",
+    "options": [
+      "Mycobacterium",
+      "Shigella",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Mycobacterium"
+  },
+  {
+    "question": "The bacteria of this genus are not facultative anaerobes:",
+    "options": [
+      "Neisseria",
+      "Shigella",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Neisseria"
+  },
+  {
+    "question": "The bacteria of this genus grow as R-colonies (rough):",
+    "options": [
+      "Mycobacterium",
+      "Shigella",
+      "Salmonella",
+      "Esherichia"
+    ],
+    "correct": "Mycobacterium"
+  },
+  {
+    "question": "The bacteria of this genus grow as R-colonies (rough):",
+    "options": [
+      "Yersinia",
+      "Vibrio",
+      "Streptococcus",
+      "Salmonella"
+    ],
+    "correct": "Yersinia"
+  },
+  {
+    "question": "The bacteria of this genus grow as R-colonies (rough):",
+    "options": [
+      "Bacillus",
+      "Bordetella",
+      "Brucella",
+      "Salmonella"
+    ],
+    "correct": "Bacillus"
+  },
+  {
+    "question": "The bacteria of this genus grow as S-colonies (smooth):",
+    "options": [
+      "Brucella",
+      "Bacillus",
+      "Mycobacterium",
+      "Yersinia"
+    ],
+    "correct": "Brucella"
+  },
+  {
+    "question": "The bacteria of this genus grow as S-colonies (smooth):",
+    "options": [
+      "Esherichia",
+      "Bacillus",
+      "Mycobacterium",
+      "Yersinia"
+    ],
+    "correct": "Esherichia"
+  },
+  {
+    "question": "Bacterioscopy is used in the diagnosing procedure of:",
+    "options": [
+      "gonorrhea",
+      "Legionnaires’ disease",
+      "colibacillosis (E.coli infection)",
+      "brucellosis"
+    ],
+    "correct": "gonorrhea"
+  },
+  {
+    "question": "Bacterioscopy is used in the diagnosing procedure of:",
+    "options": [
+      "syphilis",
+      "Legionnaires’ disease",
+      "listeriosis",
+      "brucellosis"
+    ],
+    "correct": "syphilis"
+  },
+  {
+    "question": "Bacterioscopy is used in the diagnosing procedure of:",
+    "options": [
+      "anthrax",
+      "Legionnaires’ disease",
+      "E.coli infection (escherichiosis)",
+      "typhus"
+    ],
+    "correct": "anthrax"
+  },
+  {
+    "question": "Bacterioscopy is not used in the diagnosing procedure of:",
+    "options": [
+      "Legionnaires’ disease",
+      "anthrax",
+      "tuberculosis",
+      "gas gangrene"
+    ],
+    "correct": "Legionnaires’ disease"
+  },
+  {
+    "question": "Bacterioscopy is not used in the diagnosing procedure of:",
+    "options": [
+      "typhus",
+      "relapsing fever",
+      "meningococcal meningitis",
+      "cholera"
+    ],
+    "correct": "typhus"
+  },
+  {
+    "question": "Bacterioscopy is not used in the diagnosing procedure of:",
+    "options": [
+      "brucellosis",
+      "anthrax",
+      "plague",
+      "cholera"
+    ],
+    "correct": "brucellosis"
+  },
+  {
+    "question": "A therapeutic serum is used to treat:",
+    "options": [
+      "diphtheria",
+      "typhus",
+      "relapsing fever",
+      "cholera"
+    ],
+    "correct": "diphtheria"
+  },
+  {
+    "question": "A therapeutic serum is used to treat:",
+    "options": [
+      "tetanus",
+      "tuberculosis",
+      "plague",
+      "E.coli infection (escherichiosis)"
+    ],
+    "correct": "tetanus"
+  },
+  {
+    "question": "A therapeutic serum is used to treat:",
+    "options": [
+      "botulism",
+      "syphilis",
+      "Lyme disease",
+      "E.coli infection (escherichiosis)"
+    ],
+    "correct": "botulism"
+  },
+  {
+    "question": "A skin test is used in the diagnosing procedure of:",
+    "options": [
+      "tuberculosis",
+      "typhus",
+      "relapsing fever",
+      "meningococcal meningitis",
+      "cholera"
+    ],
+    "correct": "tuberculosis"
+  },
+  {
+    "question": "A skin test is used in the diagnosing procedure of:",
+    "options": [
+      "anthrax",
+      "syphilis",
+      "listeriosis",
+      "leptospirosis"
+    ],
+    "correct": "anthrax"
+  },
+  {
+    "question": "A therapeutic vaccine is used to treat:",
+    "options": [
+      "gonorrhea",
+      "tuberculosis",
+      "plague",
+      "E.coli infection (escherichiosis)"
+    ],
+    "correct": "gonorrhea"
+  },
+  {
+    "question": "A therapeutic serum is used to treat:",
+    "options": [
+      "brucellosis",
+      "syphilis",
+      "cholera",
+      "paratyphoid fever"
+    ],
+    "correct": "brucellosis"
+  },
+  {
+    "question": "Which infectious agent causes a highly hazardous infectious disease?",
+    "options": [
+      "Yersinia pestis",
+      "Neisseria gonorrhoeae",
+      "Leptospira interrogans",
+      "Haemophilus influenzae"
+    ],
+    "correct": "Yersinia pestis"
+  },
+  {
+    "question": "Which infectious agent causes a highly hazardous infectious disease?",
+    "options": [
+      "Vibrio cholerae",
+      "Shigella flexneri",
+      "Clostridium perfringens",
+      "Bacteroides fragilis"
+    ],
+    "correct": "Vibrio cholerae"
+  },
+  {
+    "question": "All these infectious agents except one cause atypical pneumonia. Which one does not?",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Coxiella burnetii",
+      "Legionella pneumophila",
+      "Chlamydiophila pneumonia"
+    ],
+    "correct": "Streptococcus pneumoniae"
+  },
+  {
+    "question": "Dark-field microscopy is used to study:",
+    "options": [
+      "Treponema pallidum",
+      "Escherichia coli",
+      "Rickettsia",
+      "Staphylococcus",
+      "Chlamydia"
+    ],
+    "correct": "Treponema pallidum"
+  },
+  {
+    "question": "The spore-forming bacteria are:",
+    "options": [
+      "Clostridia",
+      "Streptococci",
+      "Neisseria",
+      "Salmonella",
+      "Corynebacteria"
+    ],
+    "correct": "Clostridia"
+  },
+  {
+    "question": "Which infectious agent causes relapsing fever?",
+    "options": [
+      "Borrelia recurrentis",
+      "Bordetella pertussis",
+      "Salmonella typhi",
+      "Rickettsia prowazekii",
+      "Yersinia pestis"
+    ],
+    "correct": "Borrelia recurrentis"
+  },
+  {
+    "question": "Which infectious agent causes anthrax?",
+    "options": [
+      "Bacillus anthracis",
+      "Corynebacterium diphtheriae",
+      "Bacteroides fragilis",
+      "Klebsiella pneumoniae",
+      "Pseudomonas aeruginosa"
+    ],
+    "correct": "Bacillus anthracis"
+  },
+  {
+    "question": "The first-choice medicinal drug to treat a chlamydia infection is:",
+    "options": [
+      "azithromycin",
+      "ampicillin",
+      "nystatin",
+      "gentamicin",
+      "clindamycin"
+    ],
+    "correct": "azithromycin"
+  },
+  {
+    "question": "Which bacterium produces an enterotoxin?",
+    "options": [
+      "Vibrio cholerae",
+      "Clostridium tetani",
+      "Corynebacterium diphtheriae",
+      "Bacillus anthracis"
+    ],
+    "correct": "Vibrio cholerae"
+  },
+  {
+    "question": "According to its mechanism of action related to a target cell the Botulinum toxin is:",
+    "options": [
+      "a blocker of a nerve signal transmission",
+      "an inhibitor of protein synthesis",
+      "an activator of the adenylate cyclase system",
+      "exfoliatin",
+      "hemolysin"
+    ],
+    "correct": "a blocker of a nerve signal transmission"
+  },
+  {
+    "question": "The diphtheria toxin is:",
+    "options": [
+      "a histotoxin",
+      "an endotoxin",
+      "a neurotoxin",
+      "an enterotoxin",
+      "a leukocidin"
+    ],
+    "correct": "a histotoxin"
+  },
+  {
+    "question": "What is a characteristic feature of both chlamydia and rickettsia?",
+    "options": [
+      "obligate intracellular parasitism",
+      "disjunctive reproduction",
+      "ability to accumulate glycogen",
+      "the presence of elementary bodies"
+    ],
+    "correct": "obligate intracellular parasitism"
+  },
+  {
+    "question": "The bacteria of this genus are gram-negative rods:",
+    "options": [
+      "Shigella",
+      "Clostridium",
+      "Treponema",
+      "Corynebacterium",
+      "Neisseria"
+    ],
+    "correct": "Shigella"
+  },
+  {
+    "question": "Vaccination is performed in case of:",
+    "options": [
+      "tularemia",
+      "relapsing fever",
+      "gonorrhea",
+      "psittacosis",
+      "syphilis"
+    ],
+    "correct": "tularemia"
+  },
+  {
+    "question": "The bacteria of this genus are gram-positive rods:",
+    "options": [
+      "Corynebacterium",
+      "Treponema",
+      "Salmonella",
+      "Shigella",
+      "Neisseria"
+    ],
+    "correct": "Corynebacterium"
+  },
+  {
+    "question": "The bacteria of this genus are gram-positive rods:",
+    "options": [
+      "Mycobacterium",
+      "Esherichia",
+      "Salmonella",
+      "Shigella",
+      "Francisella"
+    ],
+    "correct": "Mycobacterium"
+  },
+  {
+    "question": "Which of the following vaccines is divergent:",
+    "options": [
+      "tuberculosis",
+      "pertussis",
+      "plague",
+      "cholera",
+      "brucellosis"
+    ],
+    "correct": "tuberculosis"
+  },
+  {
+    "question": "The causative agent of whooping cough is:",
+    "options": [
+      "Bordetella pertussis",
+      "Yersinia pestis",
+      "Staphylococcus аureus",
+      "Bacillus anthracis"
+    ],
+    "correct": "Bordetella pertussis"
+  },
+  {
+    "question": "The bacteria of this genus are not gram-negative rods:",
+    "options": [
+      "Corynebacterium",
+      "Esherichia",
+      "Salmonella",
+      "Shigella",
+      "Francisella"
+    ],
+    "correct": "Corynebacterium"
+  },
+  {
+    "question": "Escherichia coli is grown on the following culture medium:",
+    "options": [
+      "Endo agar",
+      "bismuth sulfite agar",
+      "egg-yolk salt agar",
+      "Rappaport broth",
+      "alkaline agar"
+    ],
+    "correct": "Endo agar"
+  },
+  {
+    "question": "The cultural property of salmonella typhi growth on bismuth sulfite agar is:",
+    "options": [
+      "black-coloured bacterial colonies with metallic lustre",
+      "yellow-coloured smooth bacterial colonies",
+      "green-coloured rough bacterial colonies",
+      "transparent convex bacterial colonies"
+    ],
+    "correct": "black-coloured bacterial colonies with metallic lustre"
+  },
+  {
+    "question": "The Salmonella genus bacteria are:",
+    "options": [
+      "gram-negative motile rods",
+      "gram-positive motile rods",
+      "spore-forming",
+      "gram-negative cocci"
+    ],
+    "correct": "gram-negative motile rods"
+  },
+  {
+    "question": "The following is used in case of typhoid post-exposure (emergency) prevention for exposed humans:",
+    "options": [
+      "bacteriophage",
+      "split vaccine",
+      "toxoid",
+      "penicillin",
+      "multivalent immunoglobulin"
+    ],
+    "correct": "bacteriophage"
+  },
+  {
+    "question": "The vaccine for specific prevention of typhoid is:",
+    "options": [
+      "inactivated whole-cell vaccine",
+      "chemical vaccine",
+      "combination vaccine",
+      "multivalent vaccine"
+    ],
+    "correct": "inactivated whole-cell vaccine"
+  },
+  {
+    "question": "The Escherichia genus bacteria are:",
+    "options": [
+      "gram-negative motile rods",
+      "gram-positive motile rods",
+      "spore forming",
+      "gram-negative cocci"
+    ],
+    "correct": "gram-negative motile rods"
+  },
+  {
+    "question": "The feature characteristic of E.coli growth on Endo agar is:",
+    "options": [
+      "red-coloured bacterial colonies with metallic lustre",
+      "semi-transparent bacterial colonies with uneven edges",
+      "colorless smooth bacterial colonies",
+      "blue-coloured matte bacterial colonies with even edges"
+    ],
+    "correct": "red-coloured bacterial colonies with metallic lustre"
+  },
+  {
+    "question": "Salmonella pathogenicity factors are:",
+    "options": [
+      "endotoxin and microcapsule",
+      "capsule and hyaluronidase",
+      "plasma coagulase and erythrogenin",
+      "permeases",
+      "The following property helps to differentiate between pathogenic diarrhea-causing Escherichia coli and"
+    ],
+    "correct": "endotoxin and microcapsule"
+  },
+  {
+    "question": "potentially pathogenic Escherichia coli:",
+    "options": [
+      "antigenic structure",
+      "the ability to produce endotoxin",
+      "the ability to utilize lactose",
+      "the ability to produce Н2S (hydrogen sulfide)"
+    ],
+    "correct": "antigenic structure"
+  },
+  {
+    "question": "The property which helps to single out pathogenic diarrhea-causing Escherichia coli is:",
+    "options": [
+      "a set of pathogenicity factors",
+      "being lactose negative",
+      "the structure of the cell wall",
+      "production of H2S (hydrogen sulfide)"
+    ],
+    "correct": "a set of pathogenicity factors"
+  },
+  {
+    "question": "The conditions for the cultivation of Enterobacteriaceae family bacteria are:",
+    "options": [
+      "at temperature +37˚С",
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "in the organisms of sensitive animals"
+    ],
+    "correct": "at temperature +37˚С"
+  },
+  {
+    "question": "The properties of Salmonella genus bacteria are:",
+    "options": [
+      "lactose negative, produce hydrogen sulfide",
+      "immotile, lactose positive",
+      "motile, do not produce hydrogen sulfide;",
+      "gram-positive, motile"
+    ],
+    "correct": "lactose negative, produce hydrogen sulfide"
+  },
+  {
+    "question": "This enrichment growth medium is used to culture salmonellas:",
+    "options": [
+      "selenite broth",
+      "peptone water",
+      "sugar broth",
+      "salt broth"
+    ],
+    "correct": "selenite broth"
+  },
+  {
+    "question": "The properties of the Escherichia genus bacteria are:",
+    "options": [
+      "motile, do not produce hydrogen sulfide",
+      "lactose negative, produce hydrogen sulfide",
+      "immotile, lactose positive",
+      "gram-positive, motile"
+    ],
+    "correct": "motile, do not produce hydrogen sulfide"
+  },
+  {
+    "question": "The following medications are used to treat bacterial intestinal infections:",
+    "options": [
+      "eubiotics and bacteriophages",
+      "bacteriophages and vitamins",
+      "antibiotics and immunoglobulins",
+      "immunoglobulins and interferons"
+    ],
+    "correct": "eubiotics and bacteriophages"
+  },
+  {
+    "question": "The growth medium for salmonella pure culture isolation is:",
+    "options": [
+      "bismuth sulfite agar",
+      "meat peptone agar",
+      "egg-yolk salt agar",
+      "blood agar",
+      "alkaline agar"
+    ],
+    "correct": "bismuth sulfite agar"
+  },
+  {
+    "question": "This sugar is fermented to acid by salmonellas:",
+    "options": [
+      "glucose",
+      "sucrose",
+      "lactose",
+      "maltose",
+      "mannitol"
+    ],
+    "correct": "glucose"
+  },
+  {
+    "question": "Escherichia coli pathogenicity factors are:",
+    "options": [
+      "endotoxin and microcapsule",
+      "capsule and hyaluronidase",
+      "plasma coagulase and erythrogenin",
+      "permeases"
+    ],
+    "correct": "endotoxin and microcapsule"
+  },
+  {
+    "question": "Shigellae pathogenicity factors are:",
+    "options": [
+      "invasive proteins and exotoxin",
+      "Vi-antigen and endotoxin",
+      "exotoxin and flagella",
+      "hemolysin and endotoxin"
+    ],
+    "correct": "invasive proteins and exotoxin"
+  },
+  {
+    "question": "The colonies of shigellae on Endo agar are:",
+    "options": [
+      "colorless, semi-transparent",
+      "blue-coloured with the smooth edge",
+      "red-coloured, convex",
+      "green-coloured with a metallic sheen"
+    ],
+    "correct": "colorless, semi-transparent"
+  },
+  {
+    "question": "All the following are the serotypes of vibrio cholerae except:",
+    "options": [
+      "Choleraesuis",
+      "Ogawa",
+      "Inaba",
+      "Hikojima"
+    ],
+    "correct": "Choleraesuis"
+  },
+  {
+    "question": "Vibrio cholerae forms:",
+    "options": [
+      "flagella",
+      "spores",
+      "capsules",
+      "cysts"
+    ],
+    "correct": "flagella"
+  },
+  {
+    "question": "The selective growth medium for vibrio cholerae is:",
+    "options": [
+      "alkaline agar",
+      "sugar agar",
+      "saline agar",
+      "serum agar"
+    ],
+    "correct": "alkaline agar"
+  },
+  {
+    "question": "The morphology of shigellae is:",
+    "options": [
+      "gram (-) immotile rods",
+      "gram (+) rods",
+      "gram (-) motile rods",
+      "gram (-) immotile cocci",
+      "gram (+) cocci"
+    ],
+    "correct": "gram (-) immotile rods"
+  },
+  {
+    "question": "The following sugar is fermented to acid by shigellae:",
+    "options": [
+      "glucose",
+      "lactose",
+      "maltose",
+      "sucrose"
+    ],
+    "correct": "glucose"
+  },
+  {
+    "question": "The serogroups of vibrio cholerae are differentiated according to the structure of:",
+    "options": [
+      "somatic antigens",
+      "capsule antigens",
+      "flagellar antigens",
+      "exotoxins"
+    ],
+    "correct": "somatic antigens"
+  },
+  {
+    "question": "The growth media for vibrio cholerae is:",
+    "options": [
+      "peptone water",
+      "selenite broth",
+      "meat peptone broth",
+      "salt broth"
+    ],
+    "correct": "peptone water"
+  },
+  {
+    "question": "Vibrio cholerae pathogenicity factors are:",
+    "options": [
+      "enterotoxin and neuraminidase",
+      "invasive proteins and capsule",
+      "Vi-antigen and endotoxin",
+      "leukocidin and endotoxin"
+    ],
+    "correct": "enterotoxin and neuraminidase"
+  },
+  {
+    "question": "The properties of the Shigella genus bacteria are:",
+    "options": [
+      "lactose negative, immotile",
+      "motile, lactose positive",
+      "microaerophilic",
+      "produce hydrogen sulfide"
+    ],
+    "correct": "lactose negative, immotile"
+  },
+  {
+    "question": "The growth medium used for shigella pure culture isolation is:",
+    "options": [
+      "Endo agar",
+      "Olkenitsky’s medium",
+      "Rappaport broth",
+      "Kligler medium"
+    ],
+    "correct": "Endo agar"
+  },
+  {
+    "question": "Vibrio cholerae on liquid growth media forms:",
+    "options": [
+      "a membrane in 6 hours",
+      "diffuse opacity in 12 hours",
+      "a membrane in 18 hours",
+      "precipitate in 3 hours"
+    ],
+    "correct": "a membrane in 6 hours"
+  },
+  {
+    "question": "What is a characteristic of Vibrio cholerae growth in a liquid growth media:",
+    "options": [
+      "forms a film, the broth remains transparent",
+      "diffuse cloudiness of the broth",
+      "forms a film, the broth becomes cloudy"
+    ],
+    "correct": "forms a film, the broth remains transparent"
+  },
+  {
+    "question": "The test which is used to differentiate between classical and El-Tor biotypes of vibrio cholera is:",
+    "options": [
+      "chicken erythrocytes agglutination",
+      "hemadsorption test",
+      "precipitation reaction",
+      "complement fixation test"
+    ],
+    "correct": "chicken erythrocytes agglutination"
+  },
+  {
+    "question": "This reaction is used to define the antigenic structure of shigella:",
+    "options": [
+      "agglutination",
+      "neutralization",
+      "flocculation",
+      "precipitation"
+    ],
+    "correct": "agglutination"
+  },
+  {
+    "question": "This helps to differentiate between classical and El-Tor biotypes of vibrio cholerae:",
+    "options": [
+      "sensitivity to specific bacteriophages",
+      "agglutination of sheep’s erythrocytes",
+      "sensitivity to penicillin",
+      "their relation to Inaba serum"
+    ],
+    "correct": "sensitivity to specific bacteriophages"
+  },
+  {
+    "question": "The Vibrio cholerae bacteria are:",
+    "options": [
+      "gram-negative curved motile rods",
+      "gram-positive motile rods",
+      "gram-positive immotile rods",
+      "gram-negative motile cocci"
+    ],
+    "correct": "gram-negative curved motile rods"
+  },
+  {
+    "question": "The selective growth medium for Vibrio cholerae is:",
+    "options": [
+      "thiosulfate-citrate-bile salts-sucrose agar (TCBS)",
+      "egg-yolk salt agar",
+      "bismuth sulfite agar",
+      "meat peptone agar"
+    ],
+    "correct": "thiosulfate-citrate-bile salts-sucrose agar (TCBS)"
+  },
+  {
+    "question": "The growth medium for Corynebacteria pure culture isolation is:",
+    "options": [
+      "blood tellurite agar",
+      "alkaline agar",
+      "bismuth-sulfite agar",
+      "egg-yolk salt agar",
+      "serum agar"
+    ],
+    "correct": "blood tellurite agar"
+  },
+  {
+    "question": "The property of a pertussis infectious agent (Bordetella pertussis) is:",
+    "options": [
+      "it needs special growth media",
+      "it is biochemically active",
+      "it is resistant to environmental conditions",
+      "it grows on only simple culture media"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "The vaccine for specific prevention of tuberculosis is:",
+    "options": [
+      "live",
+      "molecular",
+      "whole-cell",
+      "chemical"
+    ],
+    "correct": "live"
+  },
+  {
+    "question": "The staining method used for a tuberculosis infectious agent (Mycobacterium tuberculosis) is:",
+    "options": [
+      "Ziehl-Neelsen stain",
+      "Aujeszky stain",
+      "Gram stain",
+      "Neisser stain"
+    ],
+    "correct": "Ziehl-Neelsen stain"
+  },
+  {
+    "question": "The property of Bordetella pertussis is:",
+    "options": [
+      "gram-negative small rods",
+      "large rods",
+      "gram-positive small rods",
+      "gram-negative curved rods",
+      "diplobacilli"
+    ],
+    "correct": "gram-negative small rods"
+  },
+  {
+    "question": "The volutin granules in Corynebacterium are detected with the help of this staining method:",
+    "options": [
+      "Neisser stain",
+      "Ziehl-Neelsen stain",
+      "Burri-Gin’s stain",
+      "Aujeszky stain"
+    ],
+    "correct": "Neisser stain"
+  },
+  {
+    "question": "The medication for pre-exposure specific prevention of diphtheria contains:",
+    "options": [
+      "toxoid",
+      "antitoxin",
+      "antibiotic substance",
+      "aciclovir"
+    ],
+    "correct": "toxoid"
+  },
+  {
+    "question": "The colonies of Mycobacterium tuberculosis are:",
+    "options": [
+      "gray with the irregular margin, non-transparent",
+      "black convex",
+      "colorless, semi-transparent",
+      "gray with a metallic sheen"
+    ],
+    "correct": "gray with the irregular margin, non-transparent"
+  },
+  {
+    "question": "The growth medium for Bordetella cultivation is:",
+    "options": [
+      "Bordet-Gengou agar",
+      "Wilson and Blair medium",
+      "Kitt-Tarozzi medium",
+      "Shkolnikova medium"
+    ],
+    "correct": "Bordet-Gengou agar"
+  },
+  {
+    "question": "The property of Corynebacterium diphtheriae is:",
+    "options": [
+      "it is biochemically active",
+      "it does not need special growth media",
+      "it is sensitive to environmental conditions",
+      "it grows on only simple culture media"
+    ],
+    "correct": "it is biochemically active"
+  },
+  {
+    "question": "The staining method for Bordetella pertussis is:",
+    "options": [
+      "Gram stain",
+      "Ziehl-Neelsen stain",
+      "Aujeszky stain",
+      "Neisser stain"
+    ],
+    "correct": "Gram stain"
+  },
+  {
+    "question": "The growth medium for Corynebacterium culturing is:",
+    "options": [
+      "Clauberg medium",
+      "Kligler medium",
+      "Hottinger medium",
+      "Rappaport medium"
+    ],
+    "correct": "Clauberg medium"
+  },
+  {
+    "question": "The culture medium for culturing Bordetella is:",
+    "options": [
+      "Bordet-Gengou medium",
+      "Endo medium",
+      "Clauberg medium",
+      "Ploskirev medium"
+    ],
+    "correct": "Bordet-Gengou medium"
+  },
+  {
+    "question": "The property characteristic of Mycobacterium tuberculosis is:",
+    "options": [
+      "gram-positive large rods",
+      "gram-positive small rods",
+      "gram-negative curved rods",
+      "gram-negative small ovoid rods"
+    ],
+    "correct": "gram-positive large rods"
+  },
+  {
+    "question": "The property of Mycobacterium tuberculosis is:",
+    "options": [
+      "it needs special growth media",
+      "it is sensitive to environmental conditions",
+      "it grows on only simple culture media"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "The properties characteristic of Corynebacterium diphtheriae are:",
+    "options": [
+      "gram-positive large rods",
+      "gram-positive small rods",
+      "gram-negative curved rods",
+      "gram-negative small ovoid rods"
+    ],
+    "correct": "gram-positive large rods"
+  },
+  {
+    "question": "The medication for specific treatment of diphtheria contains:",
+    "options": [
+      "antitoxin",
+      "toxoid",
+      "eubiotic",
+      "interferon"
+    ],
+    "correct": "antitoxin"
+  },
+  {
+    "question": "The optimum growth medium for mycobacteria culturing is:",
+    "options": [
+      "Löwenstein-Jensen medium",
+      "Wilson and Blair medium",
+      "Kitt-Tarozzi medium",
+      "Bordet-Gengou agar"
+    ],
+    "correct": "Löwenstein-Jensen medium"
+  },
+  {
+    "question": "Staphylococci can affect:",
+    "options": [
+      "any tissue in human body",
+      "skin and mucous membranes",
+      "internal organs",
+      "ears, nasopharynx, sinuses"
+    ],
+    "correct": "any tissue in human body"
+  },
+  {
+    "question": "Pneumonia streptococci are:",
+    "options": [
+      "elongated diplococci surrounded by capsule",
+      "spherical, assembled in grapes",
+      "spherical, assembled in chains",
+      "diplococci in the shape of coffee beans, Gram-negative"
+    ],
+    "correct": "elongated diplococci surrounded by capsule"
+  },
+  {
+    "question": "Meningococci are divided into serogroups according to the differences in:",
+    "options": [
+      "capsular antigens",
+      "somatic antigens",
+      "flagellar antigens",
+      "cell wall antigens"
+    ],
+    "correct": "capsular antigens"
+  },
+  {
+    "question": "Gonorrhea causing bacteria are:",
+    "options": [
+      "Gram-negative diplococci",
+      "Gram-positive diplococci",
+      "Gram-negative streptobacilli",
+      "Gram-positive streptobacteria",
+      "Gram-negative coccobacilli"
+    ],
+    "correct": "Gram-negative diplococci"
+  },
+  {
+    "question": "What colonies do pathogenic streptococci form on blood agar?",
+    "options": [
+      "small greyish with hemolysis",
+      "small yellow with hemolysis",
+      "large yellow without hemolysis",
+      "large white with hemolysis"
+    ],
+    "correct": "small greyish with hemolysis"
+  },
+  {
+    "question": "Scarlet fever causing bacteria are:",
+    "options": [
+      "hemolytic streptococci of serogroup A",
+      "streptococci of serogroup B",
+      "streptococci of serogroup C",
+      "streptococci of serogroup D"
+    ],
+    "correct": "hemolytic streptococci of serogroup A"
+  },
+  {
+    "question": "Gonococcal vaccine is used for:",
+    "options": [
+      "vaccine treatment",
+      "creating stable antitoxic immunity",
+      "creating passive immunity"
+    ],
+    "correct": "vaccine treatment"
+  },
+  {
+    "question": "Meningococcal bacteria are:",
+    "options": [
+      "Gram-negative ovoid diplococci",
+      "Gram-positive ovoid diplococci",
+      "Gram-negative rods",
+      "Gram-positive rods with volutin granules",
+      "Gram-negative coccobacilli"
+    ],
+    "correct": "Gram-negative ovoid diplococci"
+  },
+  {
+    "question": "The property of Staphylococcus aureus is the following:",
+    "options": [
+      "it needs special growth media",
+      "it is biochemically non-active",
+      "it has an H-antigen",
+      "it has a Vi-antigen"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "The bacteria which cause scarlet fever are:",
+    "options": [
+      "gram-positive, round, arranged in a chain",
+      "gram-positive diplococci of elongated shape surrounded by a capsule",
+      "gram-negative, round, arranged as grapes bunches",
+      "gram-negative diplococci of coffee beans shape"
+    ],
+    "correct": "gram-positive, round, arranged in a chain"
+  },
+  {
+    "question": "The property of Neisseria gonorrhoeae is the following:",
+    "options": [
+      "it needs special growth media",
+      "it is biochemically active",
+      "it has an H-antigen",
+      "it grows on simple culture media"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "Which diagnostic method is not used for diagnosing cholera?",
+    "options": [
+      "skin allergy test",
+      "Bacteriological",
+      "serological",
+      "bacterioscopic"
+    ],
+    "correct": "skin allergy test"
+  },
+  {
+    "question": "Which assay is used to determine Vibrio cholerae serovars?",
+    "options": [
+      "agglutination",
+      "precipitation",
+      "complement fixation",
+      "neutralization"
+    ],
+    "correct": "agglutination"
+  },
+  {
+    "question": "Which assay is used to evaluate the toxigenicity of Corynebacterium diphtheria?",
+    "options": [
+      "precipitation test",
+      "immonofluorescence assay",
+      "indirect hemagglutination assay",
+      "hemagglutination assay"
+    ],
+    "correct": "precipitation test"
+  },
+  {
+    "question": "The test sample for the microbiological diagnosis of scarlet fever is:",
+    "options": [
+      "pharynx swabs",
+      "blood serum",
+      "urine",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "pharynx swabs"
+  },
+  {
+    "question": "The 2-nd stage of colibacillosis bacteriological diagnosis includes:",
+    "options": [
+      "agglutination assay with the material from 10 colonies",
+      "precipitation test with the material from 1 colony",
+      "flocculation test with the material from 5 colonies"
+    ],
+    "correct": "agglutination assay with the material from 10 colonies"
+  },
+  {
+    "question": "What do typical Corynebacterium mitis colonies look like?",
+    "options": [
+      "black small rough-surfaced",
+      "large black flat",
+      "glossy grey small",
+      "glossy black small",
+      "grayish small rough-surfaced"
+    ],
+    "correct": "black small rough-surfaced"
+  },
+  {
+    "question": "What do typical Corynebacterium gravis colonies look like?",
+    "options": [
+      "greyish large rough-surfaced",
+      "large black flat",
+      "glossy grey small",
+      "glossy black small",
+      "black small rough-surfaced"
+    ],
+    "correct": "greyish large rough-surfaced"
+  },
+  {
+    "question": "Specify the assay which is used to detect antibodies in case of gonorrhea:",
+    "options": [
+      "complement fixation test;",
+      "immunofluorescence assay;",
+      "indirect hemagglutination assay;",
+      "precipitation test;",
+      "neutralization test."
+    ],
+    "correct": "complement fixation test;"
+  },
+  {
+    "question": "Choose the serodiagnostic test which is used to diagnose typhoid fever:",
+    "options": [
+      "Widal’s",
+      "Bordet-Gengou’s",
+      "Wright’s",
+      "Hedelson’s"
+    ],
+    "correct": "Widal’s"
+  },
+  {
+    "question": "The growth medium for shigella bacteria isolation is:",
+    "options": [
+      "Ploskirev’s;",
+      "Olkenitsky’s;",
+      "Rappaport’s;",
+      "Klauberg’s."
+    ],
+    "correct": "Ploskirev’s;"
+  },
+  {
+    "question": "The inoculation of gonorrhea test sample is done on:",
+    "options": [
+      "serum agar",
+      "alkaline agar",
+      "egg-yolk agar",
+      "liver agar"
+    ],
+    "correct": "serum agar"
+  },
+  {
+    "question": "The production of corynebacteria toxin is related to:",
+    "options": [
+      "lysogenization",
+      "cord factor",
+      "volutin granules",
+      "glucose fermentation",
+      "microcapsule"
+    ],
+    "correct": "lysogenization"
+  },
+  {
+    "question": "Streptococci pneumonia in sputum are:",
+    "options": [
+      "diplococci of elongated shape surrounded by a capsule;",
+      "round-shaped, arranged as grapes bunches;",
+      "round-shaped, arranged in a chain;",
+      "diplococci of coffee bean shape."
+    ],
+    "correct": "diplococci of elongated shape surrounded by a capsule;"
+  },
+  {
+    "question": "The pigment of Pseudomonas aeruginosa bacterial colonies is:",
+    "options": [
+      "green",
+      "brown",
+      "black",
+      "red"
+    ],
+    "correct": "green"
+  },
+  {
+    "question": "The immunity after diphtheria is:",
+    "options": [
+      "antitoxic",
+      "long-term",
+      "antibacterial",
+      "short-term"
+    ],
+    "correct": "antitoxic"
+  },
+  {
+    "question": "The growth medium for culturing Pseudomonas aeruginosa is:",
+    "options": [
+      "meat-peptone agar",
+      "egg-yolk salt agar",
+      "potato charcoal agar",
+      "blood-tellurite agar"
+    ],
+    "correct": "meat-peptone agar"
+  },
+  {
+    "question": "Which diagnosticum is used in Widal test:",
+    "options": [
+      "suspended dead bacteria",
+      "sera with antibodies against O- and H-antigens",
+      "phages preparations",
+      "animal RBCs"
+    ],
+    "correct": "suspended dead bacteria"
+  },
+  {
+    "question": "The following assay is used to define the antigenic structure of Escherichia:",
+    "options": [
+      "agglutination assay",
+      "hemagglutination assay",
+      "complement fixation test",
+      "precipitation reaction"
+    ],
+    "correct": "agglutination assay"
+  },
+  {
+    "question": "The Shigella bacteria:",
+    "options": [
+      "are lactose negative",
+      "form spores",
+      "have H-antigen"
+    ],
+    "correct": "are lactose negative"
+  },
+  {
+    "question": "What is the culture medium used for accumulating Vibrio cholerae when isolating it from the pathogenic material:",
+    "options": [
+      "alkaline peptone water",
+      "sugar broth",
+      "saline broth",
+      "selenite broth"
+    ],
+    "correct": "alkaline peptone water"
+  },
+  {
+    "question": "What is the growth medium for culturing streptococci?",
+    "options": [
+      "blood agar",
+      "beef-extract agar",
+      "egg-yolk salt agar",
+      "casein-charcoal agar",
+      "hepatic agar"
+    ],
+    "correct": "blood agar"
+  },
+  {
+    "question": "In case of typhoid fever the source of infection is:",
+    "options": [
+      "sick people",
+      "domestic animals",
+      "the environment"
+    ],
+    "correct": "sick people"
+  },
+  {
+    "question": "Which bacterium does not belong to the main representatives of genus Staphylococcus:",
+    "options": [
+      "pyogenes",
+      "аureus",
+      "еpidermidis",
+      "saprophyticus"
+    ],
+    "correct": "pyogenes"
+  },
+  {
+    "question": "All these mycobacteria cause tuberculosis in humans except:",
+    "options": [
+      "М. kansasii",
+      "M. tuberculosis",
+      "M. avium",
+      "M. bovis",
+      "M. africanum"
+    ],
+    "correct": "М. kansasii"
+  },
+  {
+    "question": "Staphylococci phage typing is aimed at:",
+    "options": [
+      "detecting the source and the transmission ways of the infection",
+      "isolating a pure culture",
+      "identifying staphylococci",
+      "detecting antibiotic sensitivity"
+    ],
+    "correct": "detecting the source and the transmission ways of the infection"
+  },
+  {
+    "question": "Which medium is not used to detect the saccharolytic activity of microorganisms?",
+    "options": [
+      "Muller",
+      "Kliegler",
+      "Levin",
+      "Endo"
+    ],
+    "correct": "Muller"
+  },
+  {
+    "question": "Which material for microbiological study should be taken from a patient with suspected diphtheria?",
+    "options": [
+      "mucus from the oropharynx",
+      "rectal swabs",
+      "urine",
+      "cerebrospinal fluid"
+    ],
+    "correct": "mucus from the oropharynx"
+  },
+  {
+    "question": "The pathogenicity of Mycobacterium tuberculоsis is related to:",
+    "options": [
+      "proteins of the cell wall",
+      "hemolysin",
+      "flagella",
+      "neuraminidase"
+    ],
+    "correct": "proteins of the cell wall"
+  },
+  {
+    "question": "The 3-rd stage of cholera diagnosis includes:",
+    "options": [
+      "serotypes differentiation",
+      "inoculation on specific growth media",
+      "evaluation of the growth features on MacConkey’s medium",
+      "detection of motility"
+    ],
+    "correct": "serotypes differentiation"
+  },
+  {
+    "question": "The 1-st stage of tuberculosis diagnosis includes:",
+    "options": [
+      "inoculation on specific growth media",
+      "phage typing",
+      "biochemical properties evaluation",
+      "electron microscopy"
+    ],
+    "correct": "inoculation on specific growth media"
+  },
+  {
+    "question": "The morphological characteristic of Pseudomonаs aeruginosa is:",
+    "options": [
+      "they are motile",
+      "they are immotile",
+      "they are large gram-positive rods",
+      "they are spore-producing"
+    ],
+    "correct": "they are motile"
+  },
+  {
+    "question": "The morphological characteristic of Pseudomonаs aeruginosa is:",
+    "options": [
+      "they are gram-negative rods of a medium size",
+      "they are immotile",
+      "they are large gram-positive rods",
+      "they are spore-producing"
+    ],
+    "correct": "they are gram-negative rods of a medium size"
+  },
+  {
+    "question": "Point out the characteristic property of Neisseria gonorrhoeae:",
+    "options": [
+      "it ferments glucose",
+      "it ferments sucrose",
+      "it is resistant in the environment",
+      "it produces hydrogen sulfide"
+    ],
+    "correct": "it ferments glucose"
+  },
+  {
+    "question": "The study material for the bacteriological diagnosis of shigellosis is:",
+    "options": [
+      "rectal swabs",
+      "blood",
+      "urine",
+      "wound discharge",
+      "sputum"
+    ],
+    "correct": "rectal swabs"
+  },
+  {
+    "question": "The study material for the bacteriological diagnosis of shigellosis is:",
+    "options": [
+      "feces",
+      "blood",
+      "urine",
+      "wound discharge",
+      "sputum"
+    ],
+    "correct": "feces"
+  },
+  {
+    "question": "Which preparation is used for the serological diagnosis of typhoid fever:",
+    "options": [
+      "Vi-diagnosticum",
+      "bacteriophages",
+      "adsorbed monoreceptor serum",
+      "non-adsorbed serum"
+    ],
+    "correct": "Vi-diagnosticum"
+  },
+  {
+    "question": "The rapid test for cholera diagnosis is:",
+    "options": [
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "The rapid test for cholera diagnosis is:",
+    "options": [
+      "polymerase chain reaction",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "This preparation is used for pertussis prevention:",
+    "options": [
+      "combination vaccine",
+      "attenuated vaccine",
+      "divergen vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "combination vaccine"
+  },
+  {
+    "question": "The morphological characteristic of Yersinia pseudotuberculоsis is:",
+    "options": [
+      "they are gram-negative rods of a medium size",
+      "they produce spores",
+      "they are gram-negative cocci",
+      "they are gram-positive rods"
+    ],
+    "correct": "they are gram-negative rods of a medium size"
+  },
+  {
+    "question": "The antigen of Esherichia coli is:",
+    "options": [
+      "somatic",
+      "ribosomes",
+      "proteins of the cell wall",
+      "polypeptides of the capsule",
+      "mycolic acids"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The antigen of Esherichia coli is:",
+    "options": [
+      "polysaccharides of the capsule",
+      "ribosomes",
+      "proteins of the cell wall",
+      "polypeptides of the capsule",
+      "mycolic acids"
+    ],
+    "correct": "polysaccharides of the capsule"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Legionella pneumophila:",
+    "options": [
+      "superoxide dismutase",
+      "enterotoxin",
+      "capsule",
+      "lecithinase",
+      "peroxidase"
+    ],
+    "correct": "superoxide dismutase"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Legionella pneumophila:",
+    "options": [
+      "endotoxin",
+      "enterotoxin",
+      "capsule",
+      "lecithinase",
+      "peroxidase"
+    ],
+    "correct": "endotoxin"
+  },
+  {
+    "question": "The material for bacteriological diagnosis of listeriosis is:",
+    "options": [
+      "cerebrospinal fluid",
+      "urine",
+      "bile",
+      "wound discharge"
+    ],
+    "correct": "cerebrospinal fluid"
+  },
+  {
+    "question": "The material for bacteriological diagnosis of listeriosis is:",
+    "options": [
+      "blood",
+      "urine",
+      "bile",
+      "wound discharge"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "The following assay is used for typhoid fever serodiagnosis:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "complement fixation test",
+      "precipitation test",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "The following feature is studied during the 2-nd stage of the bacteriological diagnosis for scarlet fever:",
+    "options": [
+      "the properties of hemolysis",
+      "motility",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties"
+    ],
+    "correct": "the properties of hemolysis"
+  },
+  {
+    "question": "Point out Streptococcus pneumoniae pathogenicity factor:",
+    "options": [
+      "M protein",
+      "flagella",
+      "enterotoxin",
+      "endotoxin"
+    ],
+    "correct": "M protein"
+  },
+  {
+    "question": "Point out Streptococcus pneumoniae pathogenicity factor:",
+    "options": [
+      "capsule",
+      "flagella",
+      "enterotoxin",
+      "endotoxin"
+    ],
+    "correct": "capsule"
+  },
+  {
+    "question": "This feature is studied during the 3-rd stage of the staphylococcal infection diagnosis:",
+    "options": [
+      "saccharolytic properties",
+      "the smears of the study material",
+      "the properties of hemolysis",
+      "the growth features on egg-yolk salt agar",
+      "the catalase test results"
+    ],
+    "correct": "saccharolytic properties"
+  },
+  {
+    "question": "This feature is studied during the 3-rd stage of the staphylococcal infection diagnosis:",
+    "options": [
+      "phage types (phagovars)",
+      "the smears of the study material",
+      "the properties of hemolysis",
+      "the growth features on egg-yolk salt agar",
+      "the catalase test results"
+    ],
+    "correct": "phage types (phagovars)"
+  },
+  {
+    "question": "The growth media for Yersinia enterocolitica culturing is:",
+    "options": [
+      "MacConkey agar",
+      "Wilson and Blair’s",
+      "Kitt-Tarozzi’s",
+      "Mueller-Hinton agar"
+    ],
+    "correct": "MacConkey agar"
+  },
+  {
+    "question": "Point out the antigen of Salmonella genus bacteria:",
+    "options": [
+      "polysaccharides of the capsule",
+      "ribosomes",
+      "proteins of the cell wall",
+      "polypeptides of the capsule",
+      "mycolic acids"
+    ],
+    "correct": "polysaccharides of the capsule"
+  },
+  {
+    "question": "Point out the antigen of Salmonella genus bacteria:",
+    "options": [
+      "somatic",
+      "ribosomes",
+      "proteins of the cell wall",
+      "polypeptides of the capsule",
+      "mycolic acids"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The study material for pertussis bacteriological diagnosis is:",
+    "options": [
+      "nasopharyngeal swabs",
+      "rectal swabs",
+      "wound discharge",
+      "cerebrospinal fluid"
+    ],
+    "correct": "nasopharyngeal swabs"
+  },
+  {
+    "question": "The study material for pertussis bacteriological diagnosis is:",
+    "options": [
+      "sputum",
+      "rectal swabs",
+      "wound discharge",
+      "cerebrospinal fluid"
+    ],
+    "correct": "sputum"
+  },
+  {
+    "question": "The preparation used for the staphylococcal infection treatment is:",
+    "options": [
+      "antibiotics",
+      "genetically engineered vaccine",
+      "antiseptics",
+      "toxoids",
+      "eubiotics"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "The preparation used for the post-exposure (urgent) prevention of diphtheria is:",
+    "options": [
+      "immunoglobulin",
+      "combination vaccine",
+      "attenuated vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "immunoglobulin"
+  },
+  {
+    "question": "Point out the property characteristic of Yersinia pseudotuberculоsis:",
+    "options": [
+      "it is a psychrophile",
+      "it needs only special growth media",
+      "it is resistant to heating",
+      "it has mycolic acids"
+    ],
+    "correct": "it is a psychrophile"
+  },
+  {
+    "question": "Point out the property characteristic of Yersinia pseudotuberculоsis:",
+    "options": [
+      "it has H-antigen",
+      "it needs only special growth media",
+      "it is resistant to heating",
+      "it has mycolic acids"
+    ],
+    "correct": "it has H-antigen"
+  },
+  {
+    "question": "The following is not the antigen of Neisseria gonorrhoeae:",
+    "options": [
+      "flagella",
+      "lipopolysaccharides of the outer membrane",
+      "proteins of the outer membrane",
+      "pili",
+      "capsules"
+    ],
+    "correct": "flagella"
+  },
+  {
+    "question": "The following feature is studied at the 2-nd stage of listeriosis bacteriological diagnosis:",
+    "options": [
+      "hemolysis characteristics",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "the catalase test results"
+    ],
+    "correct": "hemolysis characteristics"
+  },
+  {
+    "question": "The following feature is studied at the 2-nd stage of listeriosis bacteriological diagnosis:",
+    "options": [
+      "pure culture smear",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "the catalase test results"
+    ],
+    "correct": "pure culture smear"
+  },
+  {
+    "question": "The preparation for the staphylococcal infection prevention is:",
+    "options": [
+      "immunoglobulins",
+      "combination vaccine",
+      "eubiotics",
+      "divergent vaccine"
+    ],
+    "correct": "immunoglobulins"
+  },
+  {
+    "question": "The preparation for the staphylococcal infection prevention is:",
+    "options": [
+      "toxoids",
+      "combination vaccine",
+      "eubiotics",
+      "divergent vaccine"
+    ],
+    "correct": "toxoids"
+  },
+  {
+    "question": "The study materials for the bacteriological diagnosis of typhoid fever are all the following except:",
+    "options": [
+      "saliva",
+      "blood",
+      "urine",
+      "bile",
+      "feces"
+    ],
+    "correct": "saliva"
+  },
+  {
+    "question": "The study materials for the bacteriological diagnosis of typhoid fever are all the following except:",
+    "options": [
+      "wound discharge",
+      "blood",
+      "urine",
+      "bile",
+      "feces"
+    ],
+    "correct": "wound discharge"
+  },
+  {
+    "question": "The assay for the serodiagnosis of Legionnaires’ disease is:",
+    "options": [
+      "immunofluorescence assay",
+      "precipitation test",
+      "hemadsorption assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "The assay for the serodiagnosis of Legionnaires’ disease is:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "precipitation test",
+      "hemadsorption assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "The following feature is studied at the 2-nd stage of pertussis bacteriological diagnosis:",
+    "options": [
+      "the pure culture smear",
+      "motility",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "the results of the neutralization test"
+    ],
+    "correct": "the pure culture smear"
+  },
+  {
+    "question": "The following feature is studied at the 2-nd stage of pertussis bacteriological diagnosis:",
+    "options": [
+      "the results of the agglutination test",
+      "motility",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "the results of the neutralization test"
+    ],
+    "correct": "the results of the agglutination test"
+  },
+  {
+    "question": "The following feature is evaluated at the 3-rd stage of colibacillosis diagnosis:",
+    "options": [
+      "antigenic properties",
+      "the smears of the study material",
+      "the growth features on bismuth sulfite agar",
+      "the growth features on Endo agar",
+      "the pure culture smear"
+    ],
+    "correct": "antigenic properties"
+  },
+  {
+    "question": "The following feature is evaluated at the 3-rd stage of colibacillosis diagnosis:",
+    "options": [
+      "biochemical properties",
+      "the smears of the study material",
+      "the growth features on bismuth sulfite agar",
+      "the growth features on Endo agar",
+      "the pure culture smear"
+    ],
+    "correct": "biochemical properties"
+  },
+  {
+    "question": "Point out the preparation which is used for the treatment of the meningococcal infection:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "toxoids",
+      "eubiotics",
+      "bacteriophages"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the characteristic property of Bordetella pertussis:",
+    "options": [
+      "they form S–colonies in 3-5 days",
+      "psychrophiles",
+      "they form R–colonies in 48 hours",
+      "it is resistant to heating",
+      "thermophiles"
+    ],
+    "correct": "they form S–colonies in 3-5 days"
+  },
+  {
+    "question": "Point out the antigen of Yersinia enterocolitica:",
+    "options": [
+      "somatic",
+      "proteins of the capsule",
+      "proteins of the pili",
+      "mycolic acids"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The 1-st stage of Legionnaires’ disease diagnosis includes:",
+    "options": [
+      "infecting chicken embryos",
+      "inoculation on chocolate agar",
+      "inoculation on meat-peptone agar",
+      "neutralization test"
+    ],
+    "correct": "infecting chicken embryos"
+  },
+  {
+    "question": "The following feature is studied at the 3-rd stage of shigellosis diagnosis:",
+    "options": [
+      "the growth features on Kligler’s medium",
+      "the smear of the study material",
+      "the growth features on MacConkey’s medium",
+      "the pure culture smear",
+      "the results of the precipitation test"
+    ],
+    "correct": "the growth features on Kligler’s medium"
+  },
+  {
+    "question": "The following feature is studied at the 3-rd stage of shigellosis diagnosis:",
+    "options": [
+      "the results of the agglutination test",
+      "the smear of the study material",
+      "the growth features on MacConkey’s medium",
+      "the pure culture smear",
+      "the results of the precipitation test"
+    ],
+    "correct": "the results of the agglutination test"
+  },
+  {
+    "question": "The growth media for the culturing of Salmonella genus bacteria is:",
+    "options": [
+      "Rappaport’s medium",
+      "Monsur’s medium",
+      "Korthof’s medium",
+      "Kitt-Tarozzi’s medium"
+    ],
+    "correct": "Rappaport’s medium"
+  },
+  {
+    "question": "Which growth medium is used to isolate Typhoid fever blood culture?",
+    "options": [
+      "Rappaport medium",
+      "beef-extract agar",
+      "egg-yolk salt agar",
+      "Endo medium"
+    ],
+    "correct": "Rappaport medium"
+  },
+  {
+    "question": "Point out the biological properties of Staphylococcus aureus:",
+    "options": [
+      "ferments mannitol",
+      "it is a strict anaerobe",
+      "microaerophile",
+      "psychrophile",
+      "catalase-negative"
+    ],
+    "correct": "ferments mannitol"
+  },
+  {
+    "question": "The following procedure is held at the 2-nd stage of typhoid fever bacteriological diagnosis:",
+    "options": [
+      "agglutination assay",
+      "precipitation test",
+      "flocculation test",
+      "detection of phage types"
+    ],
+    "correct": "agglutination assay"
+  },
+  {
+    "question": "The following procedure is held at the 2-nd stage of typhoid fever bacteriological diagnosis:",
+    "options": [
+      "microscopy of the pure culture smear",
+      "precipitation test",
+      "flocculation test",
+      "detection of phage types"
+    ],
+    "correct": "microscopy of the pure culture smear"
+  },
+  {
+    "question": "The 3-rd stage of cholera diagnosis includes:",
+    "options": [
+      "serotypes differentiation",
+      "evaluation of the growth features on Monsur’s medium",
+      "evaluation of the growth features on MacConkey’s medium",
+      "detection of motility",
+      "detection of bacteria’s shape"
+    ],
+    "correct": "serotypes differentiation"
+  },
+  {
+    "question": "The 3-rd stage of cholera diagnosis includes:",
+    "options": [
+      "biotypes differentiation",
+      "evaluation of the growth features on Monsur’s medium",
+      "evaluation of the growth features on MacConkey’s medium",
+      "detection of motility",
+      "detection of bacteria’s shape"
+    ],
+    "correct": "biotypes differentiation"
+  },
+  {
+    "question": "Point out the preparation which is used for shigellosis treatment:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "antitoxins",
+      "toxoids",
+      "vaccines"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the preparation which is used for shigellosis treatment:",
+    "options": [
+      "bacteriophages",
+      "antiseptics",
+      "antitoxins",
+      "toxoids",
+      "vaccines"
+    ],
+    "correct": "bacteriophages"
+  },
+  {
+    "question": "Point out the characteristic property of Escherichia coli:",
+    "options": [
+      "it forms S-colonies in 24 hours",
+      "psychrophile",
+      "it does not grow on simple culture media",
+      "it forms R-colonies in 72 hours"
+    ],
+    "correct": "it forms S-colonies in 24 hours"
+  },
+  {
+    "question": "The material for Legionnaires’ disease diagnosis is:",
+    "options": [
+      "sputum",
+      "vaginal swab",
+      "wound discharge",
+      "rectal swab",
+      "ear swab"
+    ],
+    "correct": "sputum"
+  },
+  {
+    "question": "The 1-st stage of the staphylococcal infection diagnosis includes:",
+    "options": [
+      "inoculation on blood agar",
+      "infecting chicken embryos",
+      "inoculation on meat-peptone agar",
+      "agglutination assay",
+      "dark-field microscopy"
+    ],
+    "correct": "inoculation on blood agar"
+  },
+  {
+    "question": "The 1-st stage of the staphylococcal infection diagnosis includes:",
+    "options": [
+      "inoculation on egg-yolk salt agar",
+      "infecting chicken embryos",
+      "inoculation on meat-peptone agar",
+      "agglutination assay",
+      "dark-field microscopy"
+    ],
+    "correct": "inoculation on egg-yolk salt agar"
+  },
+  {
+    "question": "This feature is considered at the 2-nd stage of tuberculosis bacteriological diagnosis:",
+    "options": [
+      "the speed of the culture growth",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "hemolysis features",
+      "sensitivity to antibiotics"
+    ],
+    "correct": "the speed of the culture growth"
+  },
+  {
+    "question": "This feature is considered at the 2-nd stage of tuberculosis bacteriological diagnosis:",
+    "options": [
+      "morphological characteristics of the culture",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "hemolysis features",
+      "sensitivity to antibiotics"
+    ],
+    "correct": "morphological characteristics of the culture"
+  },
+  {
+    "question": "Which microbiological method is not used to diagnose tuberculosis?",
+    "options": [
+      "biological",
+      "bacterioscopic",
+      "bacteriological",
+      "skin allergy tests",
+      "serological"
+    ],
+    "correct": "biological"
+  },
+  {
+    "question": "Point out the preparation which is used for the treatment of the salmonella-caused infection:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "antitoxins",
+      "toxoids",
+      "antifungal (antimycotic) medications"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the biological properties of Corynebacterium diphtheria:",
+    "options": [
+      "it produces cystinase",
+      "psychrophile",
+      "it have 5 serotypes",
+      "it is aerotolerant"
+    ],
+    "correct": "it produces cystinase"
+  },
+  {
+    "question": "The study material for tuberculosis diagnosis is:",
+    "options": [
+      "sputum",
+      "vaginal swab",
+      "wound discharge",
+      "rectal swab",
+      "ear swab"
+    ],
+    "correct": "sputum"
+  },
+  {
+    "question": "The preparation for meningococcal meningitis prevention is:",
+    "options": [
+      "molecular vaccine",
+      "attenuated vaccine",
+      "divergent (closely-related, cross-protective) vaccine",
+      "toxoid",
+      "antibiotics"
+    ],
+    "correct": "molecular vaccine"
+  },
+  {
+    "question": "The following features are studied at the 3-rd stage of salmonellosis diagnosis:",
+    "options": [
+      "antigenic properties",
+      "the growth features on bismuth-sulfite agar",
+      "the smears of the study materials",
+      "the growth features on Endo agar"
+    ],
+    "correct": "antigenic properties"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Yersinia enterocolitica:",
+    "options": [
+      "cytotoxin",
+      "invasion/ aggression enzymes",
+      "neuraminidase",
+      "erythrogenin"
+    ],
+    "correct": "cytotoxin"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Yersinia enterocolitica:",
+    "options": [
+      "enterotoxin",
+      "invasion/ aggression enzymes",
+      "neuraminidase",
+      "erythrogenin"
+    ],
+    "correct": "enterotoxin"
+  },
+  {
+    "question": "Meningococci are cultured on:",
+    "options": [
+      "serum agar",
+      "egg-yolk agar",
+      "blood agar",
+      "alkaline agar"
+    ],
+    "correct": "serum agar"
+  },
+  {
+    "question": "Bacillus anthracis is:",
+    "options": [
+      "gram+ rod-shaped",
+      "gram+ coccus",
+      "gram- rod-shaped",
+      "gram- coccus",
+      "gram+ coccibacterium"
+    ],
+    "correct": "gram+ rod-shaped"
+  },
+  {
+    "question": "The pathogenicity factors of Yersinia pestis are:",
+    "options": [
+      "exotoxin and hemolysins",
+      "hyaluronidase and endotoxin",
+      "endotoxin and flagella",
+      "capsule and fibrinolysin"
+    ],
+    "correct": "exotoxin and hemolysins"
+  },
+  {
+    "question": "The property of Francisella tularensis is:",
+    "options": [
+      "it needs special growth media",
+      "it is biochemically active",
+      "it has H-antigen",
+      "it grows on only simple culture media"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "The peculiarity of Bacillus anthracis pure culture grown on meat-peptone agar is:",
+    "options": [
+      "the absence of capsule",
+      "the absence of flagella",
+      "formation of flagella",
+      "the absence of peptidoglycan"
+    ],
+    "correct": "the absence of capsule"
+  },
+  {
+    "question": "Pathogenicity factors of Bacillus anthracis are:",
+    "options": [
+      "exotoxin and capsule",
+      "hyaluronidase and endotoxin",
+      "endotoxin and flagella",
+      "capsule and fibrinolysin"
+    ],
+    "correct": "exotoxin and capsule"
+  },
+  {
+    "question": "Brucella bacteria are:",
+    "options": [
+      "gram- rods;",
+      "gram+ cocci;",
+      "gram+ rods;",
+      "gram- cocci."
+    ],
+    "correct": "gram- rods;"
+  },
+  {
+    "question": "Yersinia pestis forms the following structures in a sick person’s body:",
+    "options": [
+      "capsules",
+      "spores",
+      "flagella",
+      "cysts",
+      "druses"
+    ],
+    "correct": "capsules"
+  },
+  {
+    "question": "The growth medium for Francisella tularensis pure culture isolation is:",
+    "options": [
+      "egg-yolk agar",
+      "liver agar",
+      "serum agar",
+      "potato agar"
+    ],
+    "correct": "egg-yolk agar"
+  },
+  {
+    "question": "The growth medium for Bacillus anthracis cultivation is:",
+    "options": [
+      "meat-peptone agar",
+      "egg-yolk salt agar",
+      "alkaline agar",
+      "chocolate agar",
+      "serum agar"
+    ],
+    "correct": "meat-peptone agar"
+  },
+  {
+    "question": "Brucella pathogenicity factors are:",
+    "options": [
+      "capsule and endotoxin",
+      "exotoxin and hemolysins",
+      "endotoxin and flagella",
+      "neuraminidase and exotoxin"
+    ],
+    "correct": "capsule and endotoxin"
+  },
+  {
+    "question": "Yersinia pestis is:",
+    "options": [
+      "gram- rod of ovoid shape",
+      "gram+ rod with blunt ends",
+      "gram+ coccus",
+      "gram- coccus",
+      "gram+ coccibacterium"
+    ],
+    "correct": "gram- rod of ovoid shape"
+  },
+  {
+    "question": "The property of Bacillus anthracis is:",
+    "options": [
+      "it ferments gelatin",
+      "it doesn’t ferment glucose",
+      "it doesn’t ferment starch",
+      "it is motile"
+    ],
+    "correct": "it ferments gelatin"
+  },
+  {
+    "question": "The property of Yersinia pestis is:",
+    "options": [
+      "it forms rough colonies",
+      "it is aerobic",
+      "it grows only at 37С",
+      "it is aerotolerant"
+    ],
+    "correct": "it forms rough colonies"
+  },
+  {
+    "question": "Brucella species are all the following except:",
+    "options": [
+      "В. saprophyticus",
+      "В. melitensis",
+      "В. abortus",
+      "В. suis"
+    ],
+    "correct": "В. saprophyticus"
+  },
+  {
+    "question": "The growth medium for Yersinia pestis pure culture isolation is:",
+    "options": [
+      "meat-peptone agar",
+      "egg-yolk salt agar",
+      "potato charcoal agar",
+      "blood-tellurite agar"
+    ],
+    "correct": "meat-peptone agar"
+  },
+  {
+    "question": "Francisella tularensis is:",
+    "options": [
+      "gram- rod",
+      "gram+ coccus",
+      "gram+ rod",
+      "gram- coccus"
+    ],
+    "correct": "gram- rod"
+  },
+  {
+    "question": "Lyme disease is transmitted through the bites of:",
+    "options": [
+      "Ixodidae (hard) ticks",
+      "fleas",
+      "Argasidae (soft) ticks",
+      "mosquitoes"
+    ],
+    "correct": "Ixodidae (hard) ticks"
+  },
+  {
+    "question": "Treponema pallidum (causing syphilis) has this property:",
+    "options": [
+      "it stains pale-pink with Romanovsky-Giemsa stain",
+      "it is gram+",
+      "it has 20-40 primary coils",
+      "it has 5-6 primary coils"
+    ],
+    "correct": "it stains pale-pink with Romanovsky-Giemsa stain"
+  },
+  {
+    "question": "Leptospira bacteria:",
+    "options": [
+      "are thin light-coloured spiral filaments with hook-like bent ends",
+      "have 8-12 coils",
+      "stain pale-pink with Romanovsky-Giemsa stain",
+      "form spores"
+    ],
+    "correct": "are thin light-coloured spiral filaments with hook-like bent ends"
+  },
+  {
+    "question": "Borrelia bacteria:",
+    "options": [
+      "are spiral-shaped with 3-8 coils",
+      "are thin light-coloured spiral filaments with hook-like bent ends",
+      "stain red with Ziehl-Neelsen stain",
+      "are gram+ microorganisms"
+    ],
+    "correct": "are spiral-shaped with 3-8 coils"
+  },
+  {
+    "question": "Leptospira bacteria have the following peculiarities on liquid growth media:",
+    "options": [
+      "no visible changes",
+      "diffuse opacity",
+      "membrane and precipitate",
+      "membrane, transparent broth",
+      "precipitate, transparent broth"
+    ],
+    "correct": "no visible changes"
+  },
+  {
+    "question": "Treponema pallidum has the following type of motion:",
+    "options": [
+      "all mentioned here",
+      "bending motion",
+      "forward linear motion",
+      "pendulum-like motion",
+      "corkscrew motion"
+    ],
+    "correct": "all mentioned here"
+  },
+  {
+    "question": "Treponema pallidum resistance in the environment:",
+    "options": [
+      "they are rather resistant to low temperature in humid conditions",
+      "they are not sensitive to heating",
+      "they are resistant to sunlight",
+      "they are not sensitive to drying"
+    ],
+    "correct": "they are rather resistant to low temperature in humid conditions"
+  },
+  {
+    "question": "The serotypes of Leptospira are differentiated according to the specificity of:",
+    "options": [
+      "lipopolysaccharide antigen",
+      "protein antigen",
+      "flagellar antigen",
+      "Vi-antigen"
+    ],
+    "correct": "lipopolysaccharide antigen"
+  },
+  {
+    "question": "This microscopy technique is used to detect relapsing fever causative agents:",
+    "options": [
+      "dark field",
+      "electron",
+      "fluorescence",
+      "light (optical)"
+    ],
+    "correct": "dark field"
+  },
+  {
+    "question": "The growth media for Leptospira cultivation is:",
+    "options": [
+      "Korthof’s",
+      "Clauberg’s",
+      "Kligler’s",
+      "Rappaport’s"
+    ],
+    "correct": "Korthof’s"
+  },
+  {
+    "question": "The differential staining method for Spirochaete bacteria is:",
+    "options": [
+      "Romanovsky-Giemsa",
+      "Burri-Gin’s",
+      "Ziehl-Neelsen",
+      "Neisser"
+    ],
+    "correct": "Romanovsky-Giemsa"
+  },
+  {
+    "question": "Borrelia in the environment are:",
+    "options": [
+      "sensitive to drying",
+      "not sensitive to heating",
+      "not sensitive to disinfectants",
+      "persistent in soil for a long time"
+    ],
+    "correct": "sensitive to drying"
+  },
+  {
+    "question": "Treponema pallidum pathogenicity factors are:",
+    "options": [
+      "outer membrane proteins and endotoxin",
+      "erythrogenic toxin and hemolysins",
+      "endotoxin and spores",
+      "capsule and endotoxin"
+    ],
+    "correct": "outer membrane proteins and endotoxin"
+  },
+  {
+    "question": "The causative agent of epidemic relapsing fever is:",
+    "options": [
+      "B. recurrentis",
+      "B. burgdorferi",
+      "В. melitensis",
+      "В. pertussis"
+    ],
+    "correct": "B. recurrentis"
+  },
+  {
+    "question": "The property of leptospirosis pathogen is:",
+    "options": [
+      "they form secondary coils",
+      "they have “seagull wing” bends",
+      "they grow on simple culture media",
+      "they form capsules"
+    ],
+    "correct": "they form secondary coils"
+  },
+  {
+    "question": "What assay is used as a screening test for syphilis:",
+    "options": [
+      "compliment fixation test",
+      "immunofluorescence assay",
+      "hemadsorption assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "compliment fixation test"
+  },
+  {
+    "question": "Ascoli thermal precipitation test is used to diagnose:",
+    "options": [
+      "anthrax",
+      "plague",
+      "tularaemia",
+      "brucellosis"
+    ],
+    "correct": "anthrax"
+  },
+  {
+    "question": "The following procedure is held during the rapid test of leptospirosis:",
+    "options": [
+      "detection of antibodies with the help of the enzyme-linked immunosorbent assay",
+      "detection of antigens in blood with the help of the hemagglutination inhibition assay",
+      "detection of antigens in blood with the help of the enzyme-linked immunosorbent assay",
+      "detection of antibodies with the help of the precipitation test"
+    ],
+    "correct": "detection of antibodies with the help of the enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "All these methods are used to diagnose relapsing fever except:",
+    "options": [
+      "bacteriological",
+      "bacterioscopic",
+      "bioassay",
+      "serological"
+    ],
+    "correct": "bacteriological"
+  },
+  {
+    "question": "The causative agent of endemic relapsing fever is:",
+    "options": [
+      "B. duttonii",
+      "B. burgdorferi",
+      "В. melitensis",
+      "B. recurrentis",
+      "В. pertussis"
+    ],
+    "correct": "B. duttonii"
+  },
+  {
+    "question": "The 2-nd stage of anthrax diagnosis includes:",
+    "options": [
+      "the evaluation of the sensitivity to bacteriophages",
+      "the microscopy of the “hanging drop” preparation",
+      "saccharolytic properties evaluation",
+      "inoculation on meat-peptone agar",
+      "flocculation test"
+    ],
+    "correct": "the evaluation of the sensitivity to bacteriophages"
+  },
+  {
+    "question": "The 1-st stage of brucellosis diagnosis includes:",
+    "options": [
+      "infecting laboratory animals",
+      "inoculation on chocolate agar",
+      "inoculation on meat-peptone agar",
+      "neutralization test"
+    ],
+    "correct": "infecting laboratory animals"
+  },
+  {
+    "question": "The preparation for anthrax prevention is:",
+    "options": [
+      "immunoglobulins",
+      "toxoid",
+      "molecular vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "immunoglobulins"
+  },
+  {
+    "question": "The preparation for anthrax prevention is:",
+    "options": [
+      "live vaccine",
+      "toxoid",
+      "molecular vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "live vaccine"
+  },
+  {
+    "question": "Which reaction is used for the serological diagnosis of brucellosis:",
+    "options": [
+      "Wright test",
+      "Widal test",
+      "Ascoli test",
+      "Wassermann test"
+    ],
+    "correct": "Wright test"
+  },
+  {
+    "question": "How is the disease caused by Treponema palladium transmitted:",
+    "options": [
+      "vertically (from mother to child)",
+      "through food",
+      "through water"
+    ],
+    "correct": "vertically (from mother to child)"
+  },
+  {
+    "question": "Anthrax bacteria are:",
+    "options": [
+      "large blunt-pointed rods",
+      "ovoid rods, exhibiting bipolar staining",
+      "small Gram-positive rods"
+    ],
+    "correct": "large blunt-pointed rods"
+  },
+  {
+    "question": "Which microscopy method is used to detect the causative agent of syphilis:",
+    "options": [
+      "darkfield microscopy",
+      "electron microscopy",
+      "Ziehl-Neelsen staining",
+      "Romanowsky-Giemsa staining"
+    ],
+    "correct": "darkfield microscopy"
+  },
+  {
+    "question": "Which arthropods transmit plague:",
+    "options": [
+      "fleas",
+      "ticks",
+      "bedbugs",
+      "lice"
+    ],
+    "correct": "fleas"
+  },
+  {
+    "question": "What is used for Burnet test:",
+    "options": [
+      "brucellin",
+      "pestin",
+      "anthraxin",
+      "tularin"
+    ],
+    "correct": "brucellin"
+  },
+  {
+    "question": "What morphological properties do spirochetes have:",
+    "options": [
+      "they are curved",
+      "they are diplobacteria",
+      "they are branching bacteria",
+      "they form of spores"
+    ],
+    "correct": "they are curved"
+  },
+  {
+    "question": "What is used for specific prevention of plague:",
+    "options": [
+      "live vaccine",
+      "inactivated vaccine",
+      "toxoid",
+      "multipartial vaccine",
+      "specific prevention is not performed"
+    ],
+    "correct": "live vaccine"
+  },
+  {
+    "question": "This assay is used for Lyme disease serodiagnosis:",
+    "options": [
+      "indirect immonofluorescence assay",
+      "complement fixation test",
+      "indirect hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "indirect immonofluorescence assay"
+  },
+  {
+    "question": "This assay is used for Lyme disease serodiagnosis:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "complement fixation test",
+      "indirect hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "Which assay is used as a screening test for syphilis:",
+    "options": [
+      "microprecipitation",
+      "agglutination",
+      "hemagglutination inhibition",
+      "neutralization"
+    ],
+    "correct": "microprecipitation"
+  },
+  {
+    "question": "Which assay is used for the serological diagnosis of anthrax:",
+    "options": [
+      "Ascoli test",
+      "Wright test",
+      "Widal test",
+      "Wassermann test"
+    ],
+    "correct": "Ascoli test"
+  },
+  {
+    "question": "Which serologic assay is used to diagnose brucellosis:",
+    "options": [
+      "Heddelson test",
+      "Bordet-Gengou test",
+      "Wassermann test",
+      "Widal reaction"
+    ],
+    "correct": "Heddelson test"
+  },
+  {
+    "question": "Treponema pallidum forms the following structures in a sick person’s body:",
+    "options": [
+      "cysts",
+      "spores",
+      "flagella",
+      "capsules"
+    ],
+    "correct": "cysts"
+  },
+  {
+    "question": "The property of leptospirosis pathogen is:",
+    "options": [
+      "it needs special growth media",
+      "it is biochemically active",
+      "it has Vi-antigen",
+      "it grows on simple culture media"
+    ],
+    "correct": "it needs special growth media"
+  },
+  {
+    "question": "Point out the antigen of Brucella melitensis:",
+    "options": [
+      "somatic antigen",
+      "ribosomal antigen",
+      "cell wall antigen",
+      "flagellar antigen"
+    ],
+    "correct": "somatic antigen"
+  },
+  {
+    "question": "Point out the antigen of Brucella melitensis:",
+    "options": [
+      "capsule antigen",
+      "ribosomal antigen",
+      "cell wall antigen",
+      "flagellar antigen"
+    ],
+    "correct": "capsule antigen"
+  },
+  {
+    "question": "The following procedure is performed at the 3-rd stage of plague diagnosis:",
+    "options": [
+      "biochemical properties evaluation",
+      "bacterioscopy of study material smears",
+      "toxigenicity evaluation",
+      "antibodies detection",
+      "electron microscopy"
+    ],
+    "correct": "biochemical properties evaluation"
+  },
+  {
+    "question": "The following procedure is performed at the 3-rd stage of plague diagnosis:",
+    "options": [
+      "phage typing",
+      "bacterioscopy of study material smears",
+      "toxigenicity evaluation",
+      "antibodies detection",
+      "electron microscopy"
+    ],
+    "correct": "phage typing"
+  },
+  {
+    "question": "This preparation is used for anthrax treatment:",
+    "options": [
+      "antibiotics",
+      "genetically engineered vaccine",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "This preparation is used for anthrax treatment:",
+    "options": [
+      "immunoglobulin",
+      "genetically engineered vaccine",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages"
+    ],
+    "correct": "immunoglobulin"
+  },
+  {
+    "question": "The preparation for plague prevention is:",
+    "options": [
+      "antibiotics",
+      "combination vaccine",
+      "divergent vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "The preparation for plague prevention is:",
+    "options": [
+      "atennuated vaccine",
+      "combination vaccine",
+      "divergent vaccine",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "atennuated vaccine"
+  },
+  {
+    "question": "This preparation is used for leptospirosis treatment:",
+    "options": [
+      "immunoglobulin",
+      "genetically engineered vaccine",
+      "toxoids",
+      "eubiotics",
+      "bacteriophages"
+    ],
+    "correct": "immunoglobulin"
+  },
+  {
+    "question": "This preparation is used for leptospirosis treatment:",
+    "options": [
+      "antibiotics",
+      "genetically engineered vaccine",
+      "toxoids",
+      "eubiotics",
+      "bacteriophages"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Francisella tularensis:",
+    "options": [
+      "endotoxin",
+      "erythrogenin",
+      "enterotoxin",
+      "superoxide dismutase",
+      "M protein"
+    ],
+    "correct": "endotoxin"
+  },
+  {
+    "question": "Point out the assay which is not used for syphilis serodiagnosis:",
+    "options": [
+      "hemagglutination assay",
+      "immonofluorescence assay",
+      "complement fixation test",
+      "indirect hemagglutination assay",
+      "enzyme-linked immunosorbent assay"
+    ],
+    "correct": "hemagglutination assay"
+  },
+  {
+    "question": "The morphological characteristic of Leptospira genus bacteria is:",
+    "options": [
+      "they are gram-negative",
+      "they form capsules",
+      "they produce spores",
+      "they are branched"
+    ],
+    "correct": "they are gram-negative"
+  },
+  {
+    "question": "The morphological characteristic of Leptospira genus bacteria is:",
+    "options": [
+      "they form cysts",
+      "they form capsules",
+      "they produce spores",
+      "they are branched"
+    ],
+    "correct": "they form cysts"
+  },
+  {
+    "question": "Point out the antigens of Yersinia pestis:",
+    "options": [
+      "somatic",
+      "ribosomal",
+      "lipoteichoic",
+      "flagellar"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The study material for syphilis diagnosis is:",
+    "options": [
+      "blood serum",
+      "pleural cavity fluid",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "The study material for syphilis diagnosis is:",
+    "options": [
+      "lymph node aspirate",
+      "pleural cavity fluid",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "lymph node aspirate"
+  },
+  {
+    "question": "The rapid test for leptospirosis diagnosis is:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "The rapid test for leptospirosis diagnosis is:",
+    "options": [
+      "polymerase chain reaction",
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "The study material for brucellosis diagnosis is:",
+    "options": [
+      "blood serum",
+      "lymph node aspirate",
+      "pleural cavity fluid",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "The rapid test for plague diagnosis is:",
+    "options": [
+      "polymerase chain reaction",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "The rapid test for plague diagnosis is:",
+    "options": [
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "The 1-st stage of anthrax diagnosis includes:",
+    "options": [
+      "inoculation on meat-peptone agar",
+      "inoculation on chocolate agar",
+      "infecting chicken embryos",
+      "infecting monkeys"
+    ],
+    "correct": "inoculation on meat-peptone agar"
+  },
+  {
+    "question": "This assay is used to detect antibodies in case of relapsing fever:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "complement fixation test",
+      "indirect hemagglutination assay",
+      "hemagglutination inhibition assay"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "This assay is used to detect antibodies in case of relapsing fever:",
+    "options": [
+      "indirect immunofluorescence assay",
+      "complement fixation test",
+      "indirect hemagglutination assay",
+      "hemagglutination inhibition assay"
+    ],
+    "correct": "indirect immunofluorescence assay"
+  },
+  {
+    "question": "Point out the preparation which is used for leptospirosis prevention:",
+    "options": [
+      "vaccines",
+      "bacteriophages",
+      "antiseptics",
+      "eubiotics",
+      "antitoxins"
+    ],
+    "correct": "vaccines"
+  },
+  {
+    "question": "All these are the components of a spirochete cell except:",
+    "options": [
+      "spores",
+      "cytoplasmic cylinder",
+      "cell wall",
+      "fibrillar motility apparatus"
+    ],
+    "correct": "spores"
+  },
+  {
+    "question": "The cultural property of Brucella genus bacteria is:",
+    "options": [
+      "they form smooth colonies",
+      "they form rough colonies",
+      "they grow on simple culture media",
+      "they are psychrophiles"
+    ],
+    "correct": "they form smooth colonies"
+  },
+  {
+    "question": "The 1-st stage of plague diagnosis includes:",
+    "options": [
+      "inoculation on meat-peptone agar",
+      "inoculation on egg-yolk salt agar",
+      "infecting chicken embryos",
+      "dark-field microscopy"
+    ],
+    "correct": "inoculation on meat-peptone agar"
+  },
+  {
+    "question": "This feature is considered at the 3-rd stage of anthrax diagnosis:",
+    "options": [
+      "sensitivity to antibiotics",
+      "the growth features on blood agar",
+      "the results of the dark-field microscopy",
+      "spores position"
+    ],
+    "correct": "sensitivity to antibiotics"
+  },
+  {
+    "question": "Brill-Zinsser disease is:",
+    "options": [
+      "endogenous relapse",
+      "reinfection",
+      "superinfection",
+      "secondary infection"
+    ],
+    "correct": "endogenous relapse"
+  },
+  {
+    "question": "Rickettsia differ from the majority of bacteria by:",
+    "options": [
+      "the ability to multiply only in living cells",
+      "the absence of the membrane which surrounds the nucleoid",
+      "the presence of mesosomes",
+      "the presence of the internal axial filament"
+    ],
+    "correct": "the ability to multiply only in living cells"
+  },
+  {
+    "question": "Chlamydia have the following property:",
+    "options": [
+      "they are gram–",
+      "they have a branched shape",
+      "they are eukaryotes",
+      "they cause opacity on liquid growth media."
+    ],
+    "correct": "they are gram–"
+  },
+  {
+    "question": "Mycoplasma have the following property:",
+    "options": [
+      "they are able to grow on culture media",
+      "they form reticular bodies",
+      "they have a cell wall",
+      "they belong to eukaryotes"
+    ],
+    "correct": "they are able to grow on culture media"
+  },
+  {
+    "question": "Rickettsia are:",
+    "options": [
+      "gram– immotile rods",
+      "gram+ motile rods",
+      "gram– branched bacteria",
+      "gram– cocci"
+    ],
+    "correct": "gram– immotile rods"
+  },
+  {
+    "question": "The property of rickettsia is:",
+    "options": [
+      "they are obligate intracellular parasites",
+      "they are gram+",
+      "they have cocci shape",
+      "they are eukaryotes"
+    ],
+    "correct": "they are obligate intracellular parasites"
+  },
+  {
+    "question": "The property of chlamydia is:",
+    "options": [
+      "they form elementary bodies",
+      "they have a thick cell wall",
+      "they are able to grow on solid culture media",
+      "they have a coiled shape"
+    ],
+    "correct": "they form elementary bodies"
+  },
+  {
+    "question": "Mycoplasma differ from the majority of bacteria by:",
+    "options": [
+      "the absence of the cell wall",
+      "the absence of the membrane which surrounds the nucleoid",
+      "the presence of mesosomes",
+      "the ability to multiply only in living cells",
+      "the presence of the internal axial filament"
+    ],
+    "correct": "the absence of the cell wall"
+  },
+  {
+    "question": "Chlamydia psittaci is a causative agent of:",
+    "options": [
+      "ornithosis",
+      "trachoma",
+      "respiratory chlamydia infection",
+      "urogenital chlamydia infection"
+    ],
+    "correct": "ornithosis"
+  },
+  {
+    "question": "Chlamydia trachomatis is a causative agent of:",
+    "options": [
+      "urogenital infection",
+      "ornithosis",
+      "relapsing fever",
+      "endemic typhus fever"
+    ],
+    "correct": "urogenital infection"
+  },
+  {
+    "question": "Mycoplasma resistance in the environment:",
+    "options": [
+      "they are sensitive to disinfectants",
+      "they are not sensitive to ultraviolet radiation",
+      "they are not sensitive to heating",
+      "they persist in the environment for a long time"
+    ],
+    "correct": "they are sensitive to disinfectants"
+  },
+  {
+    "question": "The staining method to detect rickettsia is:",
+    "options": [
+      "Zdrodovsky stain",
+      "Loeffler stain",
+      "Neisser stain",
+      "Aujeszky stain"
+    ],
+    "correct": "Zdrodovsky stain"
+  },
+  {
+    "question": "The property of mycoplasma is:",
+    "options": [
+      "they have cocci shape",
+      "they are gram+",
+      "they are eukaryotes",
+      "they are obligate intracellular parasites"
+    ],
+    "correct": "they have cocci shape"
+  },
+  {
+    "question": "Rickettsia are cultured:",
+    "options": [
+      "in chicken embryos",
+      "on blood agar",
+      "in the anaerobic culture apparatus",
+      "on serum media"
+    ],
+    "correct": "in chicken embryos"
+  },
+  {
+    "question": "The morphology of mycoplasma is examined with the help of:",
+    "options": [
+      "phase-contrast microscopy",
+      "light microscopy",
+      "fluorescence microscopy"
+    ],
+    "correct": "phase-contrast microscopy"
+  },
+  {
+    "question": "Chlamydia differ from the majority of bacteria by:",
+    "options": [
+      "the ability to multiply only in living cells",
+      "the absence of the cell wall",
+      "the absence of the membrane which surrounds the nucleoid",
+      "the presence of mesosomes",
+      "the presence of the internal axial filament"
+    ],
+    "correct": "the ability to multiply only in living cells"
+  },
+  {
+    "question": "The basic diagnostic method of chlamydia-caused urogenital infection is:",
+    "options": [
+      "serodiagnostic method",
+      "bacteriological method",
+      "allergy skin test"
+    ],
+    "correct": "serodiagnostic method"
+  },
+  {
+    "question": "Which insects do not transmit rickettsia infection?",
+    "options": [
+      "mosquitoes",
+      "lice",
+      "ticks",
+      "fleas"
+    ],
+    "correct": "mosquitoes"
+  },
+  {
+    "question": "How are chlamydiae cultured?",
+    "options": [
+      "on cell cultures",
+      "on special culture media",
+      "on blood media"
+    ],
+    "correct": "on cell cultures"
+  },
+  {
+    "question": "The property of Rickettsia is:",
+    "options": [
+      "thin cell wall",
+      "coiled shape",
+      "eukaryotes",
+      "they are gram+"
+    ],
+    "correct": "thin cell wall"
+  },
+  {
+    "question": "What is the causative agent of endemic typhus?",
+    "options": [
+      "Rickettsia typhi",
+      "Rickettsia prowazekii",
+      "Leptospira interrogans",
+      "Serratia marcessens"
+    ],
+    "correct": "Rickettsia typhi"
+  },
+  {
+    "question": "The morphological characteristic of Mycoplasma genus bacteria is:",
+    "options": [
+      "they are gram-negative",
+      "they form a capsule",
+      "they form flagella",
+      "they are gram-positive"
+    ],
+    "correct": "they are gram-negative"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Rickettsia prowazekii:",
+    "options": [
+      "adhesins",
+      "flagella",
+      "neuraminidase",
+      "spores",
+      "plasmids"
+    ],
+    "correct": "adhesins"
+  },
+  {
+    "question": "Point out the pathogenicity factor of Rickettsia prowazekii:",
+    "options": [
+      "microcapsule",
+      "flagella",
+      "neuraminidase",
+      "spores",
+      "plasmids"
+    ],
+    "correct": "microcapsule"
+  },
+  {
+    "question": "The morphological feature of Chlamydia trachomatis is:",
+    "options": [
+      "they are gram-negative cocci",
+      "they produce spores",
+      "they are gram-positive rods",
+      "they form flagella"
+    ],
+    "correct": "they are gram-negative cocci"
+  },
+  {
+    "question": "Point out the pathogenicity factors of Rickettsia typhi:",
+    "options": [
+      "microcapsule",
+      "flagella",
+      "neuraminidase",
+      "spores",
+      "plasmids"
+    ],
+    "correct": "microcapsule"
+  },
+  {
+    "question": "Point out the pathogenicity factors of Rickettsia typhi:",
+    "options": [
+      "adhesins",
+      "flagella",
+      "neuraminidase",
+      "spores",
+      "plasmids"
+    ],
+    "correct": "adhesins"
+  },
+  {
+    "question": "The assay used for psittacosis serodiagnosis is:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "precipitation test",
+      "complement fixation test",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "The assay used for psittacosis serodiagnosis is:",
+    "options": [
+      "immunofluorescence assay",
+      "precipitation test",
+      "complement fixation test",
+      "neutralization test"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "These features are considered at the 2-nd stage of the bacteriological diagnosis of the mycoplasma infection:",
+    "options": [
+      "cultural properties",
+      "sensitivity to bacteriophages",
+      "saccharolytic properties",
+      "sensitivity to antibiotics"
+    ],
+    "correct": "cultural properties"
+  },
+  {
+    "question": "The conditions for Mycoplasma pneumoniae culturing are:",
+    "options": [
+      "3 days at37◦С",
+      "1-2 weeks at 25◦С",
+      "24 hours at 37◦С",
+      "5 days at 43◦С",
+      "2-3 weeks at 8◦С"
+    ],
+    "correct": "3 days at37◦С"
+  },
+  {
+    "question": "The cultural property of Mycoplasma genus bacteria growth on a nutrient agar is:",
+    "options": [
+      "colonies with a raised center",
+      "black-coloured bacterial colonies with a metallic sheen",
+      "yellow-coloured smooth bacterial colonies",
+      "green-coloured rough bacterial colonies"
+    ],
+    "correct": "colonies with a raised center"
+  },
+  {
+    "question": "The vaccine for specific prevention of epidemic typhus is:",
+    "options": [
+      "live",
+      "molecular",
+      "whole-cell",
+      "chemical"
+    ],
+    "correct": "live"
+  },
+  {
+    "question": "What is used for specific prevention of endemic typhus?",
+    "options": [
+      "specific prevention is not performed",
+      "live vaccine",
+      "inactivated vaccine",
+      "toxoid",
+      "multipartial vaccine"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "What is used for specific prevention of psittacosis?",
+    "options": [
+      "specific prevention is not performed",
+      "live vaccine",
+      "inactivated vaccine",
+      "toxoid",
+      "multipartial vaccine"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "What is used for specific prevention of mycoplasma infection?",
+    "options": [
+      "specific prevention is not performed",
+      "live vaccine",
+      "inactivated vaccine",
+      "toxoid",
+      "multipartial vaccine"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "The morphological characteristic of Mycoplasma pneumoniae is:",
+    "options": [
+      "they are polymorphic (multiform)",
+      "they form a capsule",
+      "they form flagella",
+      "they are gram-positive",
+      "they produce spores"
+    ],
+    "correct": "they are polymorphic (multiform)"
+  },
+  {
+    "question": "The study material for psittacosis microbiological diagnosis is:",
+    "options": [
+      "blood serum",
+      "urine",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "The assay used for a chlamydia infection serodiagnosis is:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "precipitation test",
+      "complement fixation test",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "The property of Mycoplasma pneumonia is:",
+    "options": [
+      "the absence of peptidoglycan",
+      "formation of flagella",
+      "formation of spores",
+      "the absence of ribosomes"
+    ],
+    "correct": "the absence of peptidoglycan"
+  },
+  {
+    "question": "The following procedure is held during the rapid test of Mycoplasma pneumonia infection:",
+    "options": [
+      "detection of antigens in sputum with the help of the immunofluorescence assay",
+      "detection of antibodies with the help of the hemagglutination inhibition assay",
+      "detection of antigens in blood with the help of the enzyme-linked immunosorbent assay",
+      "detection of antibodies with the help of the precipitation test"
+    ],
+    "correct": "detection of antigens in sputum with the help of the immunofluorescence assay"
+  },
+  {
+    "question": "Chlamydia trachomatis forms:",
+    "options": [
+      "reticular bodies",
+      "flagella",
+      "spores",
+      "capsules"
+    ],
+    "correct": "reticular bodies"
+  },
+  {
+    "question": "The property of Chlamydia is:",
+    "options": [
+      "it is not sensitive to environmental conditions",
+      "it is biochemically active",
+      "it does not need special growth media",
+      "it grows on only simple culture media"
+    ],
+    "correct": "it is not sensitive to environmental conditions"
+  },
+  {
+    "question": "Which diagnostic method is not used to diagnose mycoplasma infection?",
+    "options": [
+      "skin allergy test",
+      "bacteriological",
+      "serological",
+      "polymerase chain reaction"
+    ],
+    "correct": "skin allergy test"
+  },
+  {
+    "question": "The preparation used for chlamydia infection treatment is:",
+    "options": [
+      "antibiotics",
+      "genetically engineered vaccine",
+      "antiseptics",
+      "toxoids",
+      "eubiotics"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "The preparation used for mycoplasma infection treatment is:",
+    "options": [
+      "antibiotics",
+      "genetically engineered vaccine",
+      "antiseptics",
+      "toxoids",
+      "eubiotics"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Clostridia are:",
+    "options": [
+      "Gram-positive spore-forming rods",
+      "Gram-negative spore-forming rods",
+      "Gram-positive spore-forming cocci",
+      "Gram-negative spore-forming cocci",
+      "Gram-positive non-sporeforming rods"
+    ],
+    "correct": "Gram-positive spore-forming rods"
+  },
+  {
+    "question": "The preparation used for botulism treatment is:",
+    "options": [
+      "antitoxic serum",
+      "killed vaccine",
+      "toxoid",
+      "antimicrobial serum."
+    ],
+    "correct": "antitoxic serum"
+  },
+  {
+    "question": "Which assay is used to detect clostridia toxigenicity?",
+    "options": [
+      "neutralization",
+      "agglutination",
+      "precipitation",
+      "complement fixation",
+      "immunofluorescence"
+    ],
+    "correct": "neutralization"
+  },
+  {
+    "question": "Transmission route of tetanus is:",
+    "options": [
+      "contact",
+      "airborne",
+      "fecal-oral",
+      "through blood"
+    ],
+    "correct": "contact"
+  },
+  {
+    "question": "Clostridia isolation from the intact material is conducted on:",
+    "options": [
+      "bismuth sulfite agar",
+      "alkaline agar",
+      "egg-yolk salt agar",
+      "serum agar"
+    ],
+    "correct": "bismuth sulfite agar"
+  },
+  {
+    "question": "What is typical of botulism bacteria:",
+    "options": [
+      "look like tennis rackets",
+      "small rods",
+      "large thick rods",
+      "thin curved rods",
+      "look like drumsticks"
+    ],
+    "correct": "look like tennis rackets"
+  },
+  {
+    "question": "The test material in case of gas gangrene is:",
+    "options": [
+      "wound discharge",
+      "cerebrospinal fluid",
+      "feces",
+      "urine"
+    ],
+    "correct": "wound discharge"
+  },
+  {
+    "question": "The basic microbiological diagnostic method of botulism is:",
+    "options": [
+      "serological",
+      "bacterioscopic",
+      "bacteriological",
+      "skin allergy test"
+    ],
+    "correct": "serological"
+  },
+  {
+    "question": "Cl. botulinum serotypes are differentiated according to the structure of:",
+    "options": [
+      "exotoxins",
+      "flagellar antigens",
+      "somatic antigens",
+      "capsular antigens"
+    ],
+    "correct": "exotoxins"
+  },
+  {
+    "question": "Clostridia isolation from the biomaterial is performed on:",
+    "options": [
+      "Kitt-Tarozzi medium",
+      "Olkenitsky’s medium",
+      "Clauberg medium",
+      "Kligler medium"
+    ],
+    "correct": "Kitt-Tarozzi medium"
+  },
+  {
+    "question": "What is a pathogenicity factor of tetanus bacteria:",
+    "options": [
+      "exotoxin",
+      "capsule",
+      "endotoxin",
+      "pili"
+    ],
+    "correct": "exotoxin"
+  },
+  {
+    "question": "Choose a rapid test which is used for botulism diagnosis:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "immonofluorescence assay",
+      "complement fixation test",
+      "hemagglutination assay",
+      "precipitation test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "This staining method is used to detect the spores of Clostridium bacteria:",
+    "options": [
+      "Aujeszky stain",
+      "Neisser stain",
+      "Burri-Gin’s stain",
+      "Gram stain"
+    ],
+    "correct": "Aujeszky stain"
+  },
+  {
+    "question": "Pre-exposure (scheduled) mass immunization is held in case of this clostridia-caused infection:",
+    "options": [
+      "tetanus",
+      "botulism",
+      "gas gangrene",
+      "Clostridium difficile infection"
+    ],
+    "correct": "tetanus"
+  },
+  {
+    "question": "Transmission route of botulism is:",
+    "options": [
+      "fecal-oral",
+      "airborne",
+      "vector-borne",
+      "parenteral"
+    ],
+    "correct": "fecal-oral"
+  },
+  {
+    "question": "What is used for specific prevention of botulism?",
+    "options": [
+      "toxoid",
+      "live vaccine",
+      "multipartial vaccine",
+      "antiseptics",
+      "bacteriophages"
+    ],
+    "correct": "toxoid"
+  },
+  {
+    "question": "What is the toxin of tetanus bacteria?",
+    "options": [
+      "tetanolysin",
+      "fibrinolysin",
+      "erythrolysin",
+      "plasma coagulase"
+    ],
+    "correct": "tetanolysin"
+  },
+  {
+    "question": "Cl. perfringens serovars are distinguished according to the structure of:",
+    "options": [
+      "exotoxins",
+      "flagellar Ag",
+      "somatic Ag",
+      "capsular Ag"
+    ],
+    "correct": "exotoxins"
+  },
+  {
+    "question": "Which growth medium is used for the culturing of anaerobes:",
+    "options": [
+      "thioglycolate medium",
+      "egg-yolk salt agar",
+      "peptone water",
+      "serum agar"
+    ],
+    "correct": "thioglycolate medium"
+  },
+  {
+    "question": "What conditions are necessary for the culturing of anaerobic bacteria:",
+    "options": [
+      "the absence of oxygen in the air",
+      "the presence of 10% carbon dioxide in the air",
+      "the presence of nitrogen",
+      "the presence of 5% oxygen in the air"
+    ],
+    "correct": "the absence of oxygen in the air"
+  },
+  {
+    "question": "This feature is considered at the 3-rd stage of botulism diagnosis:",
+    "options": [
+      "the results of the neutralization test",
+      "the results of the agglutination test",
+      "inoculation on blood broth",
+      "inoculation on liver agar"
+    ],
+    "correct": "the results of the neutralization test"
+  },
+  {
+    "question": "The following preparation is used for tetanus treatment:",
+    "options": [
+      "antitoxins",
+      "vaccines",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages"
+    ],
+    "correct": "antitoxins"
+  },
+  {
+    "question": "The following preparation is used for tetanus treatment:",
+    "options": [
+      "antibiotics",
+      "vaccines",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Choose a rapid test which is used for tetanus diagnosis:",
+    "options": [
+      "enzyme-linked immunosorbent assay",
+      "complement fixation test",
+      "hemagglutination assay",
+      "precipitation test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay"
+  },
+  {
+    "question": "Point out the preparation which is used for botulism treatment:",
+    "options": [
+      "polyvalent sera",
+      "antiseptics",
+      "toxoids",
+      "eubiotics",
+      "bacteriophages"
+    ],
+    "correct": "polyvalent sera"
+  },
+  {
+    "question": "Point out the biological property of Clostridium tetani:",
+    "options": [
+      "resistance to the environmental factors",
+      "the ability to form cysts",
+      "high biochemical activity",
+      "they are gram-negative",
+      "the temperature of culturing is 20°С"
+    ],
+    "correct": "resistance to the environmental factors"
+  },
+  {
+    "question": "Point out the biological property of Clostridium tetani:",
+    "options": [
+      "anaerobes",
+      "the ability to form cysts",
+      "high biochemical activity",
+      "they are gram-negative",
+      "the temperature of culturing is 20°С"
+    ],
+    "correct": "anaerobes"
+  },
+  {
+    "question": "The morphological characteristic of Clostridium tetani pathogens is:",
+    "options": [
+      "they produce spores",
+      "they are branched",
+      "they form cysts",
+      "they are gram-negative cocci",
+      "they are gram-negative rods"
+    ],
+    "correct": "they produce spores"
+  },
+  {
+    "question": "Point out the pathogenicity factors of Clostridium perfringens:",
+    "options": [
+      "exotoxins",
+      "endotoxins",
+      "pili",
+      "cysts"
+    ],
+    "correct": "exotoxins"
+  },
+  {
+    "question": "The preparations for tetanus prevention is:",
+    "options": [
+      "toxoids",
+      "bacteriophages",
+      "antibiotics",
+      "antiseptics"
+    ],
+    "correct": "toxoids"
+  },
+  {
+    "question": "This feature is considered at the 3-rd stage of botulism diagnosis:",
+    "options": [
+      "the results of the neutralization test;",
+      "the results of the agglutination test;",
+      "the growth features on blood agar;",
+      "the growth features on Kitt-Tarozzi;s medium;",
+      "spores position"
+    ],
+    "correct": "the results of the neutralization test;"
+  },
+  {
+    "question": "The morphological characteristic of Clostridium perfringens bacteria is:",
+    "options": [
+      "they are gram-positive rods",
+      "they are gram-positive cocci",
+      "they are gram-negative cocci",
+      "they are gram-negative rods"
+    ],
+    "correct": "they are gram-positive rods"
+  },
+  {
+    "question": "The preparation used for gas gangrene treatment is:",
+    "options": [
+      "antibiotics",
+      "vaccines",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages",
+      "antifungal (antimycotic) medications",
+      "eubiotics"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "The preparation used for gas gangrene treatment is:",
+    "options": [
+      "antitoxins",
+      "vaccines",
+      "toxoids",
+      "antiseptics",
+      "bacteriophages",
+      "antifungal (antimycotic) medications",
+      "eubiotics"
+    ],
+    "correct": "antitoxins"
+  },
+  {
+    "question": "Which epidemiological feature is not typical of leprosy?",
+    "options": [
+      "the source is rodents",
+      "the source is a sick person",
+      "it is transmitted by contact",
+      "airborne"
+    ],
+    "correct": "the source is rodents"
+  },
+  {
+    "question": "Which biological models can be used for culturing leprosy pathogen?",
+    "options": [
+      "armadillos",
+      "guinea pigs",
+      "rabbits",
+      "golden hamsters"
+    ],
+    "correct": "armadillos"
+  },
+  {
+    "question": "The class of higher fungi is:",
+    "options": [
+      "Ascomycetes",
+      "Chitridiomycetes",
+      "Oomycetes",
+      "Hyphochitridiomycetes"
+    ],
+    "correct": "Ascomycetes"
+  },
+  {
+    "question": "The class of imperfect fungi is:",
+    "options": [
+      "Deuteromycetes",
+      "Basicliomycetes",
+      "Ascomycetes",
+      "Zigomycetes"
+    ],
+    "correct": "Deuteromycetes"
+  },
+  {
+    "question": "The morphological (structural) property characteristic of higher fungi is:",
+    "options": [
+      "septate mycelium",
+      "they produce zygospores",
+      "nonseptate mycelium",
+      "they form mesosomes"
+    ],
+    "correct": "septate mycelium"
+  },
+  {
+    "question": "The pathogenic agents of dermatophytoses belong to the following genus:",
+    "options": [
+      "Microsporum",
+      "Aspergillus",
+      "Candida",
+      "Histoplasma",
+      "Mucor"
+    ],
+    "correct": "Microsporum"
+  },
+  {
+    "question": "The class of lower fungi is:",
+    "options": [
+      "Zigomycetes",
+      "Basicliomycetes",
+      "Ascomycetes",
+      "Deuteromycetes"
+    ],
+    "correct": "Zigomycetes"
+  },
+  {
+    "question": "The free spores formed during asexual reproduction of fungi are called:",
+    "options": [
+      "conidia",
+      "sterigmata",
+      "oospores",
+      "teleomorphs"
+    ],
+    "correct": "conidia"
+  },
+  {
+    "question": "The property characteristic of fungi is:",
+    "options": [
+      "they are gram-positive",
+      "they are prokaryotes",
+      "they have no Golgi apparatus",
+      "they are gram-negative",
+      "they have axostyle"
+    ],
+    "correct": "they are gram-positive"
+  },
+  {
+    "question": "The pathogenic agents of dermatophytoses belong to the following genus:",
+    "options": [
+      "Trichophyton",
+      "Aspergillus",
+      "Candida",
+      "Histoplasma",
+      "Mucor"
+    ],
+    "correct": "Trichophyton"
+  },
+  {
+    "question": "The growth medium for fungi culturing is:",
+    "options": [
+      "Czapek medium",
+      "Klauberg’s medium",
+      "Kligler medium",
+      "Ploskirev’s medium",
+      "Olkenitsky’s medium"
+    ],
+    "correct": "Czapek medium"
+  },
+  {
+    "question": "The class of fungi which does not cause human diseases is:",
+    "options": [
+      "Hyphochitridiomycetes",
+      "Basicliomycetes",
+      "Ascomycetes",
+      "Zigomycetes"
+    ],
+    "correct": "Hyphochitridiomycetes"
+  },
+  {
+    "question": "The structures which are formed during sexual reproduction of fungi are called:",
+    "options": [
+      "teleomorphs",
+      "sterigmata",
+      "sporangia",
+      "conidia"
+    ],
+    "correct": "teleomorphs"
+  },
+  {
+    "question": "The morphological (structural) property characteristic of lower fungi is:",
+    "options": [
+      "nonseptate mycelium",
+      "septate mycelium",
+      "they produce ascospores",
+      "they form mesosomes."
+    ],
+    "correct": "nonseptate mycelium"
+  },
+  {
+    "question": "The growth medium for fungi culturing is:",
+    "options": [
+      "Sabouraud agar",
+      "Klauberg’s medium",
+      "Ploskirev’s medium",
+      "Shkolnikova medium",
+      "Olkenitsky’s medium"
+    ],
+    "correct": "Sabouraud agar"
+  },
+  {
+    "question": "The conditions for dermatophytes culturing are:",
+    "options": [
+      "1-2 weeks at 25◦С",
+      "24 hours at 37◦С",
+      "5 days at 43◦С",
+      "2-3 weeks at 8◦С"
+    ],
+    "correct": "1-2 weeks at 25◦С"
+  },
+  {
+    "question": "Typhoid fever is caused by:",
+    "options": [
+      "S. typhi",
+      "S. paratyphi",
+      "S. schottmuelleri",
+      "S. typhimurium"
+    ],
+    "correct": "S. typhi"
+  },
+  {
+    "question": "Scarlet fever is caused by:",
+    "options": [
+      "Streptococcus pyogenes",
+      "Chlamydia trachomatis",
+      "Mycoplasma pneumonia",
+      "Streptococcus pneumonia"
+    ],
+    "correct": "Streptococcus pyogenes"
+  },
+  {
+    "question": "Q fever is caused by:",
+    "options": [
+      "Coxiella burnetii",
+      "Escherichia coli",
+      "Leptospira interrogans",
+      "Shigella flexneri"
+    ],
+    "correct": "Coxiella burnetii"
+  },
+  {
+    "question": "Gas gangrene is caused by:",
+    "options": [
+      "Clostridium perfringens",
+      "Bacteroides fragilis",
+      "Legionella pneumophila",
+      "Clostridium botulinum"
+    ],
+    "correct": "Clostridium perfringens"
+  },
+  {
+    "question": "The taxonomic status of the epidemic meningitis bacterium is:",
+    "options": [
+      "genus Neisseria, species N. meningitidis",
+      "genus Streptococcus, species S. meningitidis",
+      "genus Neisseria, species N.perflava",
+      "genus Streptococcus, species S. flexneri"
+    ],
+    "correct": "genus Neisseria, species N. meningitidis"
+  },
+  {
+    "question": "The causative agent of botulism forms:",
+    "options": [
+      "flagella",
+      "capsules",
+      "cysts",
+      "druses"
+    ],
+    "correct": "flagella"
+  },
+  {
+    "question": "The causative agent of scarlet fever forms:",
+    "options": [
+      "capsules",
+      "flagella",
+      "cysts",
+      "druses"
+    ],
+    "correct": "capsules"
+  },
+  {
+    "question": "The causative agent of Lyme disease forms:",
+    "options": [
+      "fibrils",
+      "cysts",
+      "capsules",
+      "druses"
+    ],
+    "correct": "fibrils"
+  },
+  {
+    "question": "Which diagnostic preparation is used in the Wright test?",
+    "options": [
+      "suspended dead bacteria",
+      "sera with anti-O and anti-H antibodies",
+      "phages preparations",
+      "animal RBCs"
+    ],
+    "correct": "suspended dead bacteria"
+  },
+  {
+    "question": "Which diagnostic preparation is used in the Ascoli test?",
+    "options": [
+      "sera with antibodies",
+      "suspended dead bacteria",
+      "phages preparations",
+      "animal RBCs"
+    ],
+    "correct": "sera with antibodies"
+  },
+  {
+    "question": "Which diagnostic preparation is used in the Wassermann test?",
+    "options": [
+      "treponemal antigen",
+      "sera with antibodies",
+      "suspended dead bacteria",
+      "phages preparations",
+      "human RBCs"
+    ],
+    "correct": "treponemal antigen"
+  },
+  {
+    "question": "What is a characteristic feature of Escherichia coli growth in liquid culture media?",
+    "options": [
+      "diffuse cloudiness of the broth",
+      "forms a film, the broth remains transparent",
+      "forms a film, the broth becomes cloudy",
+      "forms a precipitate without clouding the broth"
+    ],
+    "correct": "diffuse cloudiness of the broth"
+  },
+  {
+    "question": "What is a characteristic feature of Shigella flexneri growth in liquid culture media?",
+    "options": [
+      "diffuse cloudiness of the broth",
+      "forms a film, the broth remains transparent",
+      "forms a film, the broth becomes cloudy",
+      "forms a precipitate without clouding the broth"
+    ],
+    "correct": "diffuse cloudiness of the broth"
+  },
+  {
+    "question": "What is a characteristic feature of Salmonella typhi growth in liquid culture media?",
+    "options": [
+      "diffuse cloudiness of the broth",
+      "forms a film, the broth remains transparent",
+      "forms a film, the broth becomes cloudy",
+      "forms a precipitate without clouding the broth"
+    ],
+    "correct": "diffuse cloudiness of the broth"
+  },
+  {
+    "question": "Which preparation is used for the Mantoux test?",
+    "options": [
+      "tuberculin",
+      "pestin",
+      "anthraxin",
+      "tularin",
+      "brucellin"
+    ],
+    "correct": "tuberculin"
+  },
+  {
+    "question": "The preparation used for the Diaskintest contains:",
+    "options": [
+      "antigens of mycobacteria",
+      "treponemal antigen",
+      "sera with antibodies",
+      "suspended dead bacteria"
+    ],
+    "correct": "antigens of mycobacteria"
+  },
+  {
+    "question": "The conditions for the culturing of Streptococcus bacteria are:",
+    "options": [
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "at temperature +4˚С",
+      "in the organisms of sensitive animals"
+    ],
+    "correct": "microaerophilic conditions"
+  },
+  {
+    "question": "The conditions for the culturing of Clostridium bacteria are:",
+    "options": [
+      "anaerobic conditions",
+      "microaerophilic conditions",
+      "at room temperature",
+      "at temperature +4˚С",
+      "in the organisms of sensitive animals"
+    ],
+    "correct": "anaerobic conditions"
+  },
+  {
+    "question": "The conditions for the culturing of Yersinia bacteria are:",
+    "options": [
+      "at temperature +28˚С",
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "in the organisms of sensitive animals"
+    ],
+    "correct": "at temperature +28˚С"
+  },
+  {
+    "question": "The conditions for the culturing of Neisseria bacteria are:",
+    "options": [
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "at temperature +4˚С",
+      "in the organisms of sensitive animals"
+    ],
+    "correct": "microaerophilic conditions"
+  },
+  {
+    "question": "The conditions for the culturing of Mycobacterium bacteria are:",
+    "options": [
+      "aerobic conditions",
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "at temperature +4˚С"
+    ],
+    "correct": "aerobic conditions"
+  },
+  {
+    "question": "The conditions for the culturing of Staphylococcus bacteria are:",
+    "options": [
+      "aerobic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "at temperature +4˚С"
+    ],
+    "correct": "aerobic conditions"
+  },
+  {
+    "question": "The conditions for the culturing of Chlamydia bacteria are:",
+    "options": [
+      "in the organisms of sensitive animals",
+      "microaerophilic conditions",
+      "anaerobic conditions",
+      "at room temperature",
+      "at temperature +4˚С"
+    ],
+    "correct": "in the organisms of sensitive animals"
+  },
+  {
+    "question": "Neisseria pathogenicity factors are:",
+    "options": [
+      "an endotoxin and a polysaccharide capsule",
+      "a polypeptide capsule and an exotoxin",
+      "plasma coagulase and erythrogenin",
+      "permeases"
+    ],
+    "correct": "an endotoxin and a polysaccharide capsule"
+  },
+  {
+    "question": "The pathogenicity factors of the scarlet fever causative agent are:",
+    "options": [
+      "leucocidin and erythrogenin",
+      "an endotoxin and a microcapsule",
+      "a capsule and hyaluronidase",
+      "permeases"
+    ],
+    "correct": "leucocidin and erythrogenin"
+  },
+  {
+    "question": "Corynebacterium diphtheria pathogenicity factors are:",
+    "options": [
+      "an exotoxin and a microcapsule",
+      "an endotoxin and spores",
+      "plasma coagulase and erythrogenin",
+      "permeases end leucocidin"
+    ],
+    "correct": "an exotoxin and a microcapsule"
+  },
+  {
+    "question": "Bordetella pertussis pathogenicity factors are:",
+    "options": [
+      "an endotoxin and an exotoxin",
+      "plasma coagulase and hyaluronidase",
+      "leucocidin and erythrogenin",
+      "permeases"
+    ],
+    "correct": "an endotoxin and an exotoxin"
+  },
+  {
+    "question": "Leptospira pathogenicity factors are:",
+    "options": [
+      "plasma coagulase and fibrinolysin",
+      "spores and a capsule",
+      "leucocidin and erythrogenin",
+      "permeases"
+    ],
+    "correct": "plasma coagulase and fibrinolysin"
+  },
+  {
+    "question": "The pathogenicity factors of the epidemic meningitis causative agent are:",
+    "options": [
+      "hyaluronidase and pili",
+      "plasma coagulase and erythrogenin",
+      "permeases and an exotoxin",
+      "spores and leucocidin"
+    ],
+    "correct": "hyaluronidase and pili"
+  },
+  {
+    "question": "Cl. botulinum pathogenicity factors are:",
+    "options": [
+      "an exotoxin and hemolysins",
+      "an endotoxin and a microcapsule",
+      "a capsule and hyaluronidase",
+      "plasma coagulase and erythrogenin"
+    ],
+    "correct": "an exotoxin and hemolysins"
+  },
+  {
+    "question": "The antigen of Streptococcus pyogenes is:",
+    "options": [
+      "a polysaccharide of the cell wall",
+      "proteins of the outer membrane",
+      "ribosomes",
+      "polypeptides of the capsule",
+      "mycolic acids"
+    ],
+    "correct": "a polysaccharide of the cell wall"
+  },
+  {
+    "question": "The antigen of Streptococcus pneumonia is:",
+    "options": [
+      "a polysaccharide of the capsule",
+      "ribosomes",
+      "lipopolysaccharides of the outer membrane",
+      "mycolic acids"
+    ],
+    "correct": "a polysaccharide of the capsule"
+  },
+  {
+    "question": "The antigen of Bordetella pertussis is:",
+    "options": [
+      "somatic",
+      "ribosomes",
+      "proteins of the cell wall",
+      "mycolic acids"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The antigen of Bacillus anthracis is:",
+    "options": [
+      "polypeptides of the capsule",
+      "ribosomes",
+      "lipopolysaccharides of the outer membrane",
+      "mycolic acids"
+    ],
+    "correct": "polypeptides of the capsule"
+  },
+  {
+    "question": "The antigen of Francisella tularensis is:",
+    "options": [
+      "somatic",
+      "ribosomes",
+      "proteins of the cell wall",
+      "mycolic acids"
+    ],
+    "correct": "somatic"
+  },
+  {
+    "question": "The antigen of Clostridium tetani is:",
+    "options": [
+      "flagella",
+      "ribosomes",
+      "lipopolysaccharides of the outer membrane",
+      "mycolic acids"
+    ],
+    "correct": "flagella"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of gonorrhea is:",
+    "options": [
+      "urine sediment",
+      "cerebrospinal fluid",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "urine sediment"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of leptospirosis is:",
+    "options": [
+      "urine",
+      "pharyngeal swabs",
+      "rectal swabs",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "urine"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of salmonellosis is:",
+    "options": [
+      "feces",
+      "pharyngeal swabs",
+      "cerebrospinal fluid",
+      "urine",
+      "wound discharge"
+    ],
+    "correct": "feces"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of epidemic meningitis is:",
+    "options": [
+      "cerebrospinal fluid",
+      "rectal swabs",
+      "urine",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "cerebrospinal fluid"
+  },
+  {
+    "question": "The study materials for the microbiological diagnosis of anthrax are all the following ones except:",
+    "options": [
+      "cerebrospinal fluid",
+      "blood",
+      "urine",
+      "sputum",
+      "wound discharge",
+      "feces"
+    ],
+    "correct": "cerebrospinal fluid"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of cholera is:",
+    "options": [
+      "feces",
+      "pharyngeal swabs",
+      "cerebrospinal fluid",
+      "sputum",
+      "wound discharge"
+    ],
+    "correct": "feces"
+  },
+  {
+    "question": "The study material for the microbiological diagnosis of tetanus is:",
+    "options": [
+      "blood serum",
+      "pharyngeal swabs",
+      "urine",
+      "sputum",
+      "feces"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "The rapid test for scarlet fever diagnosis is:",
+    "options": [
+      "enzyme-linked immunosorbent assay (ELISA)",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "enzyme-linked immunosorbent assay (ELISA)"
+  },
+  {
+    "question": "The rapid test for tuberculosis diagnosis is:",
+    "options": [
+      "polymerase chain reaction",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "The rapid test for epidemic meningitis diagnosis is:",
+    "options": [
+      "latex agglutination assay",
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test"
+    ],
+    "correct": "latex agglutination assay"
+  },
+  {
+    "question": "The rapid test for tularemia diagnosis is:",
+    "options": [
+      "immunofluorescence assay",
+      "compliment fixation test",
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemagglutination assay"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "The rapid test for typhus diagnosis is:",
+    "options": [
+      "enzyme-linked immunosorbent assay (ELISA)",
+      "precipitation test",
+      "hemagglutination assay",
+      "hemadsorption assay",
+      "neutralization test"
+    ],
+    "correct": "enzyme-linked immunosorbent assay (ELISA)"
+  },
+  {
+    "question": "The assay for the serodiagnosis of pertussis is:",
+    "options": [
+      "agglutination assay",
+      "immunofluorescence assay",
+      "precipitation test",
+      "hemadsorption assay",
+      "neutralization test"
+    ],
+    "correct": "agglutination assay"
+  },
+  {
+    "question": "The assay for the serodiagnosis of epidemic meningitis is:",
+    "options": [
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemadsorption assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "indirect hemagglutination assay"
+  },
+  {
+    "question": "The assay for the serodiagnosis of tularemia is:",
+    "options": [
+      "indirect hemagglutination assay",
+      "precipitation test",
+      "hemadsorption assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "indirect hemagglutination assay"
+  },
+  {
+    "question": "The assays for the serodiagnosis of typhus are all the ones mentioned below except:",
+    "options": [
+      "precipitation test",
+      "indirect hemagglutination assay",
+      "agglutination assay",
+      "compliment fixation test",
+      "enzyme-linked immunosorbent assay (ELISA)"
+    ],
+    "correct": "precipitation test"
+  },
+  {
+    "question": "The preparation for gonorrhea prevention is:",
+    "options": [
+      "specific prevention is not performed",
+      "a combination vaccine",
+      "eubiotics",
+      "a divergent vaccine",
+      "toxoids"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "The preparation for scarlet fever prevention is:",
+    "options": [
+      "specific prevention is not performed",
+      "a combination vaccine",
+      "eubiotics",
+      "a divergent vaccine",
+      "toxoids"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "The preparation for the pneumococcal infection prevention is:",
+    "options": [
+      "an inactivated vaccine",
+      "immunoglobulins",
+      "eubiotics",
+      "a divergent vaccine",
+      "toxoids"
+    ],
+    "correct": "an inactivated vaccine"
+  },
+  {
+    "question": "The preparation for pertussis prevention is:",
+    "options": [
+      "an inactivated vaccine",
+      "immunoglobulins",
+      "eubiotics",
+      "a divergent vaccine",
+      "specific prevention is not performed"
+    ],
+    "correct": "an inactivated vaccine"
+  },
+  {
+    "question": "The preparation for syphilis prevention is:",
+    "options": [
+      "specific prevention is not performed",
+      "a combination vaccine",
+      "eubiotics",
+      "a divergent vaccine",
+      "toxoids"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "The preparation for salmonellosis prevention is:",
+    "options": [
+      "bacteriophages",
+      "an inactivated vaccine",
+      "a multipartial vaccine",
+      "immunoglobulins"
+    ],
+    "correct": "bacteriophages"
+  },
+  {
+    "question": "The preparation for shigellosis prevention is:",
+    "options": [
+      "bacteriophages",
+      "immunoglobulins",
+      "toxoids",
+      "antiseptics",
+      "a divergent vaccine"
+    ],
+    "correct": "bacteriophages"
+  },
+  {
+    "question": "The preparation for brucellosis prevention is:",
+    "options": [
+      "a live vaccine",
+      "specific prevention is not performed",
+      "toxoids",
+      "antiseptics"
+    ],
+    "correct": "a live vaccine"
+  },
+  {
+    "question": "The preparation for tularemia prevention is:",
+    "options": [
+      "a live vaccine",
+      "specific prevention is not performed",
+      "toxoids",
+      "eubiotics",
+      "antiseptics"
+    ],
+    "correct": "a live vaccine"
+  },
+  {
+    "question": "The preparation for cholera prevention is:",
+    "options": [
+      "an inactivated vaccine",
+      "eubiotics",
+      "a divergent vaccine",
+      "specific prevention is not performed",
+      "a toxoid (anatoxin)"
+    ],
+    "correct": "an inactivated vaccine"
+  },
+  {
+    "question": "The preparation for relapsing fever prevention is:",
+    "options": [
+      "specific prevention is not performed",
+      "a combination vaccine",
+      "eubiotics",
+      "a divergent vaccine",
+      "toxoids"
+    ],
+    "correct": "specific prevention is not performed"
+  },
+  {
+    "question": "Point out the preparation which is used for scarlet fever treatment:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "toxoids",
+      "vaccines"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the preparation which is used for pertussis treatment:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "eubiotics",
+      "toxoids",
+      "vaccines"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the preparation which is used for tuberculosis treatment:",
+    "options": [
+      "antibiotics",
+      "antiseptics",
+      "eubiotics",
+      "toxoids",
+      "vaccines"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Point out the preparation which is used for shigellosis treatment:",
+    "options": [
+      "bacteriophages",
+      "immunoglobulins",
+      "toxoids",
+      "antiseptics",
+      "a divergent vaccine"
+    ],
+    "correct": "bacteriophages"
+  }
+]
